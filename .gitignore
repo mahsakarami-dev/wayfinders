@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Secrets
+.env
+
+# Database
+database/
+
+# Build output and logs
+dist/
+build/
+coverage/
+*.log
+.DS_Store
