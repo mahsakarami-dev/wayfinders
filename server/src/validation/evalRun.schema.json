@@ -1,0 +1,32 @@
+{
+  "$id": "evalRun",
+  "title": "POST /api/eval body (one evaluation run)",
+  "type": "object",
+  "required": ["label", "metrics"],
+  "additionalProperties": false,
+  "properties": {
+    "label": { "type": "string", "minLength": 1, "maxLength": 100 },
+    "split": { "enum": ["train", "validation", "test"] },
+    "queries": { "type": "integer", "minimum": 1 },
+    "planner": {
+      "type": "object", "additionalProperties": false,
+      "properties": { "name": { "type": "string", "maxLength": 100 }, "model": { "type": "string", "maxLength": 100 } }
+    },
+    "metrics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["deliveryRate", "finalPassRate"],
+      "properties": {
+        "deliveryRate": { "$ref": "#/$defs/rate" },
+        "commonsenseMicro": { "$ref": "#/$defs/rate" },
+        "commonsenseMacro": { "$ref": "#/$defs/rate" },
+        "hardMicro": { "$ref": "#/$defs/rate" },
+        "hardMacro": { "$ref": "#/$defs/rate" },
+        "finalPassRate": { "$ref": "#/$defs/rate" }
+      }
+    },
+    "byLevel": { "type": "object", "maxProperties": 10 },
+    "notes": { "type": "string", "maxLength": 2000 }
+  },
+  "$defs": { "rate": { "type": "number", "minimum": 0, "maximum": 1, "description": "0 to 1, e.g. 0.42 = 42%" } }
+}
