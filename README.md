@@ -9,8 +9,8 @@ You type a trip request, such as "3 days in Denver for 2 people with a 1,900 dol
 | Name | Part |
 |---|---|
 | Niyoosha Tahami | Server and database |
-| Mahsa Karami | AI agent and evaluation |
-| Md Yeasin Khan | Front end |
+| Mahsa Karami | Front end and evaluation |
+| Md Yeasin Khan | AI agent |
 
 ## Tech we are using
 
@@ -33,7 +33,8 @@ You type a trip request, such as "3 days in Denver for 2 people with a 1,900 dol
 
 - Server and database: in progress (branch `server-side`)
 - AI agent: 
-- Front end: 
+- Front end: not started (Mahsa)
+- Evaluation: not started (Mahsa). Plan: 60 test queries from TravelPlanner
 - AWS deployment: 
 
 ## Run the server
