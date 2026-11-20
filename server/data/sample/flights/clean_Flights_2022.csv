@@ -1,0 +1,36 @@
+Flight Number,Price,DepTime,ArrTime,ActualElapsedTime,FlightDate,OriginCityName,DestCityName,Distance
+F3900101,182,07:10,10:35,2 hours 25 minutes,2022-03-13,Seattle,Denver,1024
+F3900102,241,15:40,19:02,2 hours 22 minutes,2022-03-13,Seattle,Denver,1024
+F3900103,176,11:15,12:58,2 hours 43 minutes,2022-03-13,Denver,Seattle,1024
+F3900104,134,11:03,13:31,1 hours 28 minutes,2022-03-13,Washington,Myrtle Beach,397
+F3900105,129,16:20,17:51,1 hours 31 minutes,2022-03-13,Myrtle Beach,Washington,397
+F3900106,182,07:10,10:35,2 hours 25 minutes,2022-03-14,Seattle,Denver,1024
+F3900107,241,15:40,19:02,2 hours 22 minutes,2022-03-14,Seattle,Denver,1024
+F3900108,176,11:15,12:58,2 hours 43 minutes,2022-03-14,Denver,Seattle,1024
+F3900109,134,11:03,13:31,1 hours 28 minutes,2022-03-14,Washington,Myrtle Beach,397
+F3900110,129,16:20,17:51,1 hours 31 minutes,2022-03-14,Myrtle Beach,Washington,397
+F3900111,182,07:10,10:35,2 hours 25 minutes,2022-03-15,Seattle,Denver,1024
+F3900112,241,15:40,19:02,2 hours 22 minutes,2022-03-15,Seattle,Denver,1024
+F3900113,176,11:15,12:58,2 hours 43 minutes,2022-03-15,Denver,Seattle,1024
+F3900114,134,11:03,13:31,1 hours 28 minutes,2022-03-15,Washington,Myrtle Beach,397
+F3900115,129,16:20,17:51,1 hours 31 minutes,2022-03-15,Myrtle Beach,Washington,397
+F3900116,182,07:10,10:35,2 hours 25 minutes,2022-03-16,Seattle,Denver,1024
+F3900117,241,15:40,19:02,2 hours 22 minutes,2022-03-16,Seattle,Denver,1024
+F3900118,176,11:15,12:58,2 hours 43 minutes,2022-03-16,Denver,Seattle,1024
+F3900119,134,11:03,13:31,1 hours 28 minutes,2022-03-16,Washington,Myrtle Beach,397
+F3900120,129,16:20,17:51,1 hours 31 minutes,2022-03-16,Myrtle Beach,Washington,397
+F3900121,182,07:10,10:35,2 hours 25 minutes,2022-03-17,Seattle,Denver,1024
+F3900122,241,15:40,19:02,2 hours 22 minutes,2022-03-17,Seattle,Denver,1024
+F3900123,176,11:15,12:58,2 hours 43 minutes,2022-03-17,Denver,Seattle,1024
+F3900124,134,11:03,13:31,1 hours 28 minutes,2022-03-17,Washington,Myrtle Beach,397
+F3900125,129,16:20,17:51,1 hours 31 minutes,2022-03-17,Myrtle Beach,Washington,397
+F3900126,182,07:10,10:35,2 hours 25 minutes,2022-03-18,Seattle,Denver,1024
+F3900127,241,15:40,19:02,2 hours 22 minutes,2022-03-18,Seattle,Denver,1024
+F3900128,176,11:15,12:58,2 hours 43 minutes,2022-03-18,Denver,Seattle,1024
+F3900129,134,11:03,13:31,1 hours 28 minutes,2022-03-18,Washington,Myrtle Beach,397
+F3900130,129,16:20,17:51,1 hours 31 minutes,2022-03-18,Myrtle Beach,Washington,397
+F3900131,182,07:10,10:35,2 hours 25 minutes,2022-03-19,Seattle,Denver,1024
+F3900132,241,15:40,19:02,2 hours 22 minutes,2022-03-19,Seattle,Denver,1024
+F3900133,176,11:15,12:58,2 hours 43 minutes,2022-03-19,Denver,Seattle,1024
+F3900134,134,11:03,13:31,1 hours 28 minutes,2022-03-19,Washington,Myrtle Beach,397
+F3900135,129,16:20,17:51,1 hours 31 minutes,2022-03-19,Myrtle Beach,Washington,397
