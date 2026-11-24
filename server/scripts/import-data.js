@@ -3,7 +3,7 @@
 //   npm run import:sample    the small sample in data/sample (a few seconds)
 //   npm run import:full      the full database in ../database (a few minutes)
 //
-// Each import deletes the old data first, so it's safe to run again.
+// Each import deletes the old data first so that it is safe to run again.
 require('dotenv').config();
 
 const fs = require('fs');
@@ -25,8 +25,7 @@ function toNumber(text) {
   return isNaN(number) ? null : number;
 }
 
-// For each file: where it is, which model it goes into, and how to turn one CSV row
-// (with the dataset's column names) into one of our documents.
+// For each file: where it is, which model it goes into, and how to turn one CSV row (with the dataset's column names) into one of our documents.
 // A row missing important values returns null and is skipped.
 const FILES = [
   {
@@ -113,8 +112,6 @@ const FILES = [
 ];
 
 // Reads a CSV file row by row and saves it in batches of 5,000.
-// Reading row by row (a "stream") means even the huge flights file never has to fit
-// in memory at once, like the SAX parser idea from Lecture 04.
 async function importCsv(filePath, model, convert) {
   const rows = fs.createReadStream(filePath).pipe(
     parse({ columns: true, skip_empty_lines: true, trim: true, bom: true, relax_quotes: true })
@@ -204,8 +201,7 @@ async function main() {
   }
 }
 
-// Only run main() when this file is started from the command line,
-// not when the tests "require" it to use importFolder.
+// Only run main() when this file is started from the command line, not when the tests "require" it to use importFolder.
 if (require.main === module) {
   main();
 }
