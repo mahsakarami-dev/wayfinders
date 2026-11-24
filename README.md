@@ -4,6 +4,8 @@ An AI travel planning app for our ITEC 4020 group project (Fall 2026, York Unive
 
 You type a trip request, such as "3 days in Denver for 2 people with a 1,900 dollar budget". An AI agent searches flights, places to stay, restaurants and attractions in our database, then gives back a day-by-day plan that stays within the budget.
 
+**Live API (AWS EC2):** http://35.183.39.25:4000/api/health
+
 ## Team
 
 | Name | Part |
@@ -31,13 +33,27 @@ You type a trip request, such as "3 days in Denver for 2 people with a 1,900 dol
 
 ## Status
 
-- Server and database: in progress (branch `server-side`)
-- AI agent: 
-- Front end: not started (Mahsa)
+- Server and database: done for Checkpoint 1 (Niyoosha)
+- AI agent: in progress (Yeasin)
+- Front end: in progress (Mahsa)
 - Evaluation: not started (Mahsa). Plan: 60 test queries from TravelPlanner
-- AWS deployment: 
+- AWS deployment: running on EC2 with Docker, database on MongoDB Atlas
 
 ## Run the server
+
+You need Node 20 and either a local MongoDB or an Atlas connection string.
+
+```
+cd server
+npm install
+cp .env.example .env    #fill in MONGO_URL and ADMIN_TOKEN
+npm run import:sample
+npm run dev
+```
+
+Then open http://localhost:4000/api/health. Run the tests with `npm test`.
+
+The API is described in [server/docs/API.md](server/docs/API.md). To try it in Postman, import [docs/wayfinders.postman_collection.json](docs/wayfinders.postman_collection.json) and set `baseUrl`.
 
 ## Secrets
 
