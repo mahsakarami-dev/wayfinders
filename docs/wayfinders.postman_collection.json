@@ -1,0 +1,164 @@
+{
+  "info": {
+    "name": "Wayfinders API",
+    "description": "Requests for the Wayfinders server. Set baseUrl to http://localhost:4000 or the EC2 address. The examples use the sample data (npm run import:sample).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:4000" },
+    { "key": "adminToken", "value": "" },
+    { "key": "planId", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/health"
+      }
+    },
+    {
+      "name": "Plans",
+      "item": [
+        {
+          "name": "Create plan",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('status is 201', () => pm.response.to.have.status(201));",
+                  "if (pm.response.code === 201) pm.collectionVariables.set('planId', pm.response.json()._id);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "{{baseUrl}}/api/plans",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"query\": \"3 days, Seattle to Denver, $1,900, no shared rooms please\",\n  \"origin\": \"Seattle\",\n  \"destination\": \"Denver\",\n  \"startDate\": \"2022-03-13\",\n  \"days\": 3,\n  \"people\": 2,\n  \"budget\": 1900,\n  \"constraints\": { \"roomType\": \"not shared room\" }\n}"
+            }
+          }
+        },
+        {
+          "name": "Create plan (missing fields, 400)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "{{baseUrl}}/api/plans",
+            "body": { "mode": "raw", "raw": "{\n  \"origin\": \"Seattle\"\n}" }
+          }
+        },
+        {
+          "name": "List plans",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/plans?page=1&limit=20"
+          }
+        },
+        {
+          "name": "Get plan",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/plans/{{planId}}"
+          }
+        },
+        {
+          "name": "Get plan as CSV",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Accept", "value": "text/csv" }],
+            "url": "{{baseUrl}}/api/plans/{{planId}}"
+          }
+        },
+        {
+          "name": "Export plans (JSONL)",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/plans/export"
+          }
+        },
+        {
+          "name": "Delete plan (admin)",
+          "request": {
+            "method": "DELETE",
+            "header": [{ "key": "X-Admin-Token", "value": "{{adminToken}}" }],
+            "url": "{{baseUrl}}/api/plans/{{planId}}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Search",
+      "item": [
+        {
+          "name": "Cities",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/cities?q=den" }
+        },
+        {
+          "name": "Flights",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/search/flights?origin=Seattle&destination=Denver&date=2022-03-13"
+          }
+        },
+        {
+          "name": "Accommodations",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/search/accommodations?city=Denver&roomType=not shared room"
+          }
+        },
+        {
+          "name": "Restaurants",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/search/restaurants?city=Denver"
+          }
+        },
+        {
+          "name": "Attractions",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/search/attractions?city=Denver"
+          }
+        },
+        {
+          "name": "Distance",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/search/distance?origin=Seattle&destination=Denver"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Evaluation",
+      "item": [
+        {
+          "name": "List results",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/eval" }
+        },
+        {
+          "name": "Add result (admin)",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "X-Admin-Token", "value": "{{adminToken}}" }
+            ],
+            "url": "{{baseUrl}}/api/eval",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"label\": \"placeholder baseline\",\n  \"queries\": 60,\n  \"metrics\": { \"deliveryRate\": 1, \"finalPassRate\": 0.03 }\n}"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

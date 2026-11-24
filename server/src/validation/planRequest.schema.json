@@ -1,0 +1,103 @@
+{
+  "$id": "planRequest",
+  "title": "POST /api/plans body",
+  "type": "object",
+  "required": [
+    "origin",
+    "destination",
+    "startDate",
+    "days",
+    "people",
+    "budget"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "query": {
+      "type": "string",
+      "maxLength": 1000,
+      "description": "The user's request in their own words (optional, passed to the agent)"
+    },
+    "origin": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 60
+    },
+    "destination": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 60,
+      "description": "A city (or a state for multi-city trips)"
+    },
+    "startDate": {
+      "type": "string",
+      "format": "date",
+      "description": "YYYY-MM-DD"
+    },
+    "days": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 7
+    },
+    "people": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 8
+    },
+    "budget": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100000,
+      "description": "Whole US dollars for the whole group (integers avoid the float-money trap)"
+    },
+    "constraints": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "houseRule": {
+          "enum": [
+            "parties",
+            "smoking",
+            "children under 10",
+            "pets",
+            "visitors"
+          ]
+        },
+        "roomType": {
+          "enum": [
+            "entire room",
+            "private room",
+            "shared room",
+            "not shared room"
+          ]
+        },
+        "transportation": {
+          "enum": [
+            "no flight",
+            "no self-driving"
+          ]
+        },
+        "cuisines": {
+          "type": "array",
+          "maxItems": 7,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "Chinese",
+              "American",
+              "Italian",
+              "Mexican",
+              "Indian",
+              "Mediterranean",
+              "French"
+            ]
+          }
+        }
+      }
+    },
+    "evalIdx": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Only for evaluation runs: the TravelPlanner validation query number (idx), so exports line up with the official scorer"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "$id": "agentPlan",
+  "title": "What a planner (the AI agent) must return",
+  "description": "All costs are TOTALS for the whole group in whole or decimal USD. The server adds them up.",
+  "type": "object",
+  "required": ["days"],
+  "properties": {
+    "days": {
+      "type": "array", "minItems": 1, "maxItems": 7,
+      "items": {
+        "type": "object",
+        "required": ["day", "currentCity"],
+        "properties": {
+          "day": { "type": "integer", "minimum": 1 },
+          "currentCity": { "type": "string", "minLength": 1 },
+          "transportation": {
+            "type": ["object", "null"],
+            "required": ["mode", "cost"],
+            "properties": {
+              "mode": { "enum": ["flight", "self-driving", "taxi"] },
+              "from": { "type": "string" }, "to": { "type": "string" },
+              "flightNumber": { "type": "string" },
+              "depTime": { "type": "string" }, "arrTime": { "type": "string" },
+              "duration": { "type": "string" }, "distance": { "type": "string" },
+              "cost": { "type": "number", "minimum": 0 }
+            }
+          },
+          "breakfast": { "$ref": "#/$defs/costItem" },
+          "lunch": { "$ref": "#/$defs/costItem" },
+          "dinner": { "$ref": "#/$defs/costItem" },
+          "attractions": { "type": "array", "items": { "$ref": "#/$defs/place" } },
+          "accommodation": { "$ref": "#/$defs/costItem" }
+        }
+      }
+    },
+    "status": { "enum": ["complete", "partial"] },
+    "notes": { "type": "array", "items": { "type": "string" } },
+    "planner": { "type": "object", "properties": { "name": { "type": "string" }, "model": { "type": "string" } } }
+  },
+  "$defs": {
+    "place": { "type": "object", "required": ["name", "city"], "properties": { "name": { "type": "string" }, "city": { "type": "string" } } },
+    "costItem": {
+      "type": ["object", "null"],
+      "required": ["name", "city", "cost"],
+      "properties": { "name": { "type": "string" }, "city": { "type": "string" }, "cost": { "type": "number", "minimum": 0 } }
+    }
+  }
+}
