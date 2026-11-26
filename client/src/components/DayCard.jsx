@@ -1,6 +1,3 @@
-// One card for one day of the trip.
-
-// Shows one meal or stay, or "–" when there is none.
 function Item({ label, item }) {
   return (
     <li>

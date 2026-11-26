@@ -1,4 +1,3 @@
-// The whole plan: total vs budget, any notes, and one card per day.
 import DayCard from './DayCard.jsx'
 
 function PlanView({ plan }) {

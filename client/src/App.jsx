@@ -1,9 +1,9 @@
-// Wayfinders front end (Checkpoint 1): the trip form and what happens when it is sent.
+
 import { useState } from 'react'
 import { createPlan } from './api.js'
 import PlanView from './components/PlanView.jsx'
 
-// Starting values for the form (these cities exist in the sample data).
+
 const EMPTY_FORM = {
   origin: 'Seattle',
   destination: 'Denver',
@@ -15,24 +15,23 @@ const EMPTY_FORM = {
 
 function App() {
   const [form, setForm] = useState(EMPTY_FORM)
-  const [plan, setPlan] = useState(null) // the plan from the server
+  const [plan, setPlan] = useState(null) 
   const [loading, setLoading] = useState(false)
-  const [error, setError] = useState(null) // { message, details }
+  const [error, setError] = useState(null) 
 
-  // Updates one field when the user types.
+  
   function handleChange(event) {
     setForm({ ...form, [event.target.name]: event.target.value })
   }
 
-  // Sends the form to the server without reloading the page.
+
   async function handleSubmit(event) {
-    event.preventDefault() // stop the browser's normal full-page submit
+    event.preventDefault() 
     setLoading(true)
     setError(null)
     setPlan(null)
 
     try {
-      // The server wants whole numbers, but form inputs are text, so convert them.
       const newPlan = await createPlan({
         ...form,
         days: Number(form.days),
@@ -50,7 +49,6 @@ function App() {
   return (
     <main>
       <h1>Wayfinders</h1>
-      <p>Plan a trip. Dates must be in 2022 (the TravelPlanner data).</p>
 
       <form onSubmit={handleSubmit}>
         <label>From <input name="origin" value={form.origin} onChange={handleChange} required /></label>
