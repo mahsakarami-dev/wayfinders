@@ -55,6 +55,22 @@ Then open http://localhost:4000/api/health. Run the tests with `npm test`.
 
 The API is described in [server/docs/API.md](server/docs/API.md). To try it in Postman, import [docs/wayfinders.postman_collection.json](docs/wayfinders.postman_collection.json) and set `baseUrl`.
 
+## Run the client
+
+You need Node 20+.
+
+```
+cd client
+npm install
+npm run dev
+```
+
+Then open http://localhost:5173. The client calls the server at `http://localhost:4000` by default. To use the live EC2 server instead (PowerShell):
+
+```
+$env:VITE_API_URL="http://35.183.39.25:4000"; npm run dev
+```
+
 ## Secrets
 
 We never commit API keys or database passwords. They go in a `.env` file, which is in `.gitignore`.
