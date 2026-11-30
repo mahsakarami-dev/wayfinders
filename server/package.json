@@ -8,6 +8,7 @@
     "dev": "node --watch src/server.js",
     "import:sample": "node scripts/import-data.js data/sample",
     "import:full": "node scripts/import-data.js ../database",
+    "import:atlas": "node scripts/import-data.js ../database 2022-03",
     "test": "jest --runInBand"
   },
   "license": "UNLICENSED",
