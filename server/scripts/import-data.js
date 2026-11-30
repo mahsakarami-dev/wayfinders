@@ -2,6 +2,7 @@
 //
 //   npm run import:sample    the small sample in data/sample (a few seconds)
 //   npm run import:full      the full database in ../database (a few minutes)
+//   npm run import:atlas     full database but only March 2022 flights (fits in free Atlas)
 //
 // Each import deletes the old data first so that it is safe to run again.
 require('dotenv').config();
@@ -158,16 +159,24 @@ async function importCities(filePath) {
 }
 
 // Imports every file in a database folder. Also used by the tests.
-async function importFolder(folder, log = () => {}) {
+// flightMonth (like "2022-03") keeps only flights from that month.
+async function importFolder(folder, log = () => {}, flightMonth = null) {
   for (const item of FILES) {
     const filePath = path.join(folder, item.file);
     if (!fs.existsSync(filePath)) {
       log(`  ${item.file}: not found, skipped`);
       continue;
     }
+    let convert = item.convert;
+    if (item.model === Flight && flightMonth) {
+      convert = (row) => {
+        const doc = item.convert(row);
+        return doc && doc.date.startsWith(flightMonth) ? doc : null;
+      };
+    }
     await item.model.deleteMany({}); // remove the old data first
-    const result = await importCsv(filePath, item.model, item.convert);
-    log(`  ${item.file}: ${result.saved} saved` + (result.skipped ? `, ${result.skipped} incomplete rows skipped` : ''));
+    const result = await importCsv(filePath, item.model, convert);
+    log(`  ${item.file}: ${result.saved} saved` + (result.skipped ? `, ${result.skipped} rows skipped` : ''));
   }
 
   const citiesPath = path.join(folder, 'background/citySet_with_states.txt');
@@ -179,8 +188,9 @@ async function importFolder(folder, log = () => {}) {
 }
 
 async function main() {
-  // The folder comes from the command line: node scripts/import-data.js <folder>
+  // From the command line: node scripts/import-data.js <folder> [flight month]
   const folder = path.resolve(process.argv[2] || 'data/sample');
+  const flightMonth = process.argv[3] || null;
   if (!fs.existsSync(folder)) {
     console.error('Folder not found: ' + folder);
     console.error('Download the TravelPlanner database (see README) or give the right folder.');
@@ -190,8 +200,8 @@ async function main() {
   const mongoUrl = process.env.MONGO_URL || 'mongodb://127.0.0.1:27017/wayfinders';
   try {
     await mongoose.connect(mongoUrl);
-    console.log('Importing from ' + folder);
-    await importFolder(folder, console.log);
+    console.log('Importing from ' + folder + (flightMonth ? ' (flights from ' + flightMonth + ' only)' : ''));
+    await importFolder(folder, console.log, flightMonth);
     await mongoose.connection.syncIndexes(); // build the indexes from the models
     console.log('Done!');
   } catch (err) {

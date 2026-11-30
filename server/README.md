@@ -37,11 +37,13 @@ Sample cities: Seattle, Denver, Washington, Myrtle Beach (dates 2022-03-13 to 20
 
 1. Download `database.zip` from the [TravelPlanner README](https://github.com/OSU-NLP-Group/TravelPlanner#setup-environment) (Google Drive link)
 2. Unzip it at the **top of the repo** (next to `server/`), so you have `database/flights`, `database/accommodations`, …
-3. `npm run import:full` (takes a few minutes)
+3. Import it:
+   - Local MongoDB: `npm run import:full` (everything, about 3.8 million flights, takes a few minutes)
+   - Atlas: `npm run import:atlas` (everything, but only flights from March 2022)
 
 The `database` folder is in `.gitignore`, so it never gets committed (it's ~290 MB).
 
-> MongoDB Atlas's free tier holds 512 MB. If the full import runs out of space there, import it into a local MongoDB instead.
+> Atlas's free tier only holds 512 MB and all the flights are over 800 MB. All the TravelPlanner validation queries are in March 2022, so `import:atlas` only keeps those flights (about 560,000). That's what the live server on EC2 uses.
 
 ## Tests
 
