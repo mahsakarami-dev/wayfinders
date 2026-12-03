@@ -1,0 +1,2615 @@
+{
+  "benchmark": "TravelPlanner (Xie et al., ICML 2024), CC-BY-4.0",
+  "source": "https://huggingface.co/datasets/osunlp/TravelPlanner",
+  "split": "validation",
+  "seed": 4020,
+  "count": 60,
+  "queries": [
+    {
+      "idx": 7,
+      "level": "easy",
+      "days": 3,
+      "label": {
+        "org": "Missoula",
+        "dest": "Dallas",
+        "days": 3,
+        "visiting_city_number": 1,
+        "date": [
+          "2022-03-23",
+          "2022-03-24",
+          "2022-03-25"
+        ],
+        "people_number": 1,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 1900,
+        "query": "Please create a travel plan for a 3-day trip from Missoula to Dallas scheduled from March 23rd to March 25th, 2022. The budget for this trip is set at $1,900.",
+        "level": "easy"
+      },
+      "request": {
+        "query": "Please create a travel plan for a 3-day trip from Missoula to Dallas scheduled from March 23rd to March 25th, 2022. The budget for this trip is set at $1,900.",
+        "origin": "Missoula",
+        "destination": "Dallas",
+        "startDate": "2022-03-23",
+        "days": 3,
+        "people": 1,
+        "budget": 1900,
+        "evalIdx": 7
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 9,
+      "level": "easy",
+      "days": 3,
+      "label": {
+        "org": "Sarasota",
+        "dest": "Philadelphia",
+        "days": 3,
+        "visiting_city_number": 1,
+        "date": [
+          "2022-03-02",
+          "2022-03-03",
+          "2022-03-04"
+        ],
+        "people_number": 1,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 2100,
+        "query": "Can you help me plan a trip that begins in Sarasota and ends in Philadelphia? The trip should span over 3 days, from March 2nd to March 4th, 2022, and adhere to a budget of $2,100.",
+        "level": "easy"
+      },
+      "request": {
+        "query": "Can you help me plan a trip that begins in Sarasota and ends in Philadelphia? The trip should span over 3 days, from March 2nd to March 4th, 2022, and adhere to a budget of $2,100.",
+        "origin": "Sarasota",
+        "destination": "Philadelphia",
+        "startDate": "2022-03-02",
+        "days": 3,
+        "people": 1,
+        "budget": 2100,
+        "evalIdx": 9
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 12,
+      "level": "easy",
+      "days": 3,
+      "label": {
+        "org": "St. Petersburg",
+        "dest": "Appleton",
+        "days": 3,
+        "visiting_city_number": 1,
+        "date": [
+          "2022-03-19",
+          "2022-03-20",
+          "2022-03-21"
+        ],
+        "people_number": 1,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 1200,
+        "query": "Please devise a travel plan that starts from St. Petersburg and heads to Appleton, taking place across 3 days from March 19th to March 21st, 2022. This itinerary is for an individual, with a budget allocated at $1,200.",
+        "level": "easy"
+      },
+      "request": {
+        "query": "Please devise a travel plan that starts from St. Petersburg and heads to Appleton, taking place across 3 days from March 19th to March 21st, 2022. This itinerary is for an individual, with a budget allocated at $1,200.",
+        "origin": "St. Petersburg",
+        "destination": "Appleton",
+        "startDate": "2022-03-19",
+        "days": 3,
+        "people": 1,
+        "budget": 1200,
+        "evalIdx": 12
+      },
+      "peerTest": true
+    },
+    {
+      "idx": 14,
+      "level": "easy",
+      "days": 3,
+      "label": {
+        "org": "Denver",
+        "dest": "Appleton",
+        "days": 3,
+        "visiting_city_number": 1,
+        "date": [
+          "2022-03-04",
+          "2022-03-05",
+          "2022-03-06"
+        ],
+        "people_number": 1,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 1800,
+        "query": "Could you arrange a travel plan for me starting from Denver and going to Appleton for 3 days, specifically from March 4th to March 6th, 2022? I'm traveling alone and I have a budget of $1,800 for this trip.",
+        "level": "easy"
+      },
+      "request": {
+        "query": "Could you arrange a travel plan for me starting from Denver and going to Appleton for 3 days, specifically from March 4th to March 6th, 2022? I'm traveling alone and I have a budget of $1,800 for this trip.",
+        "origin": "Denver",
+        "destination": "Appleton",
+        "startDate": "2022-03-04",
+        "days": 3,
+        "people": 1,
+        "budget": 1800,
+        "evalIdx": 14
+      },
+      "peerTest": true
+    },
+    {
+      "idx": 15,
+      "level": "easy",
+      "days": 3,
+      "label": {
+        "org": "St. Louis",
+        "dest": "Las Vegas",
+        "days": 3,
+        "visiting_city_number": 1,
+        "date": [
+          "2022-03-29",
+          "2022-03-30",
+          "2022-03-31"
+        ],
+        "people_number": 1,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 1300,
+        "query": "Please arrange a 3-day trip for me departing from St. Louis and visiting Las Vegas from March 29th to March 31st, 2022. My budget for this journey is $1,300.",
+        "level": "easy"
+      },
+      "request": {
+        "query": "Please arrange a 3-day trip for me departing from St. Louis and visiting Las Vegas from March 29th to March 31st, 2022. My budget for this journey is $1,300.",
+        "origin": "St. Louis",
+        "destination": "Las Vegas",
+        "startDate": "2022-03-29",
+        "days": 3,
+        "people": 1,
+        "budget": 1300,
+        "evalIdx": 15
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 17,
+      "level": "easy",
+      "days": 3,
+      "label": {
+        "org": "St. Louis",
+        "dest": "Washington",
+        "days": 3,
+        "visiting_city_number": 1,
+        "date": [
+          "2022-03-01",
+          "2022-03-02",
+          "2022-03-03"
+        ],
+        "people_number": 1,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 1500,
+        "query": "Can you help draft a 3-day travel plan, starting on March 1st, 2022 and ending on March 3rd, 2022, for one person departing from St. Louis and heading to Washington with a budget of $1,500?",
+        "level": "easy"
+      },
+      "request": {
+        "query": "Can you help draft a 3-day travel plan, starting on March 1st, 2022 and ending on March 3rd, 2022, for one person departing from St. Louis and heading to Washington with a budget of $1,500?",
+        "origin": "St. Louis",
+        "destination": "Washington",
+        "startDate": "2022-03-01",
+        "days": 3,
+        "people": 1,
+        "budget": 1500,
+        "evalIdx": 17
+      },
+      "peerTest": true
+    },
+    {
+      "idx": 20,
+      "level": "easy",
+      "days": 3,
+      "label": {
+        "org": "Providence",
+        "dest": "Orlando",
+        "days": 3,
+        "visiting_city_number": 1,
+        "date": [
+          "2022-03-24",
+          "2022-03-25",
+          "2022-03-26"
+        ],
+        "people_number": 1,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 1800,
+        "query": "Could you assist with a 3-day travel itinerary starting from Providence to Orlando, with a visit planned to only one city? The travel dates are from March 24th to March 26th, 2022, and the budget for the trip should not exceed $1,800.",
+        "level": "easy"
+      },
+      "request": {
+        "query": "Could you assist with a 3-day travel itinerary starting from Providence to Orlando, with a visit planned to only one city? The travel dates are from March 24th to March 26th, 2022, and the budget for the trip should not exceed $1,800.",
+        "origin": "Providence",
+        "destination": "Orlando",
+        "startDate": "2022-03-24",
+        "days": 3,
+        "people": 1,
+        "budget": 1800,
+        "evalIdx": 20
+      },
+      "peerTest": true
+    },
+    {
+      "idx": 23,
+      "level": "easy",
+      "days": 5,
+      "label": {
+        "org": "Little Rock",
+        "dest": "Texas",
+        "days": 5,
+        "visiting_city_number": 2,
+        "date": [
+          "2022-03-14",
+          "2022-03-15",
+          "2022-03-16",
+          "2022-03-17",
+          "2022-03-18"
+        ],
+        "people_number": 1,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 3900,
+        "query": "Could you create a 5-day travel plan for one person departing from Little Rock and visiting 2 cities in Texas from March 14th to March 18th, 2022? The budget for this trip is set at $3,900.",
+        "level": "easy"
+      },
+      "request": {
+        "query": "Could you create a 5-day travel plan for one person departing from Little Rock and visiting 2 cities in Texas from March 14th to March 18th, 2022? The budget for this trip is set at $3,900.",
+        "origin": "Little Rock",
+        "destination": "Texas",
+        "startDate": "2022-03-14",
+        "days": 5,
+        "people": 1,
+        "budget": 3900,
+        "evalIdx": 23
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 27,
+      "level": "easy",
+      "days": 5,
+      "label": {
+        "org": "Billings",
+        "dest": "Minnesota",
+        "days": 5,
+        "visiting_city_number": 2,
+        "date": [
+          "2022-03-06",
+          "2022-03-07",
+          "2022-03-08",
+          "2022-03-09",
+          "2022-03-10"
+        ],
+        "people_number": 1,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 4000,
+        "query": "Can you create a 5-day travel plan for me that begins in Billings and includes visits to 2 cities in Minnesota? The journey should take place from March 6th to March 10th, 2022, with a budget of $4,000.",
+        "level": "easy"
+      },
+      "request": {
+        "query": "Can you create a 5-day travel plan for me that begins in Billings and includes visits to 2 cities in Minnesota? The journey should take place from March 6th to March 10th, 2022, with a budget of $4,000.",
+        "origin": "Billings",
+        "destination": "Minnesota",
+        "startDate": "2022-03-06",
+        "days": 5,
+        "people": 1,
+        "budget": 4000,
+        "evalIdx": 27
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 28,
+      "level": "easy",
+      "days": 5,
+      "label": {
+        "org": "Washington",
+        "dest": "Virginia",
+        "days": 5,
+        "visiting_city_number": 2,
+        "date": [
+          "2022-03-15",
+          "2022-03-16",
+          "2022-03-17",
+          "2022-03-18",
+          "2022-03-19"
+        ],
+        "people_number": 1,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 2200,
+        "query": "Could you create a 5-day travel plan for me, beginning in Washington, visiting 2 cities in Virginia from March 15th to March 19th, 2022? I have a budget of $2,200 for this trip.",
+        "level": "easy"
+      },
+      "request": {
+        "query": "Could you create a 5-day travel plan for me, beginning in Washington, visiting 2 cities in Virginia from March 15th to March 19th, 2022? I have a budget of $2,200 for this trip.",
+        "origin": "Washington",
+        "destination": "Virginia",
+        "startDate": "2022-03-15",
+        "days": 5,
+        "people": 1,
+        "budget": 2200,
+        "evalIdx": 28
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 29,
+      "level": "easy",
+      "days": 5,
+      "label": {
+        "org": "Richmond",
+        "dest": "Tennessee",
+        "days": 5,
+        "visiting_city_number": 2,
+        "date": [
+          "2022-03-05",
+          "2022-03-06",
+          "2022-03-07",
+          "2022-03-08",
+          "2022-03-09"
+        ],
+        "people_number": 1,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 2600,
+        "query": "Can you assist in crafting a travel schedule departing from Richmond and traveling to 2 cities in Tennessee? The journey will last 5 days, starting on March 5th and concluding on March 9th, 2022. The travel budget is set at $2,600.",
+        "level": "easy"
+      },
+      "request": {
+        "query": "Can you assist in crafting a travel schedule departing from Richmond and traveling to 2 cities in Tennessee? The journey will last 5 days, starting on March 5th and concluding on March 9th, 2022. The travel budget is set at $2,600.",
+        "origin": "Richmond",
+        "destination": "Tennessee",
+        "startDate": "2022-03-05",
+        "days": 5,
+        "people": 1,
+        "budget": 2600,
+        "evalIdx": 29
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 30,
+      "level": "easy",
+      "days": 5,
+      "label": {
+        "org": "Key West",
+        "dest": "Indiana",
+        "days": 5,
+        "visiting_city_number": 2,
+        "date": [
+          "2022-03-10",
+          "2022-03-11",
+          "2022-03-12",
+          "2022-03-13",
+          "2022-03-14"
+        ],
+        "people_number": 1,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 2000,
+        "query": "Can you help me devise a travel plan that begins in Key West and covers 2 cities in Indiana? The travel dates are from March 10th to March 14th, 2022, and the budget for the trip is $2,000.",
+        "level": "easy"
+      },
+      "request": {
+        "query": "Can you help me devise a travel plan that begins in Key West and covers 2 cities in Indiana? The travel dates are from March 10th to March 14th, 2022, and the budget for the trip is $2,000.",
+        "origin": "Key West",
+        "destination": "Indiana",
+        "startDate": "2022-03-10",
+        "days": 5,
+        "people": 1,
+        "budget": 2000,
+        "evalIdx": 30
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 34,
+      "level": "easy",
+      "days": 5,
+      "label": {
+        "org": "Charlotte",
+        "dest": "New Jersey",
+        "days": 5,
+        "visiting_city_number": 2,
+        "date": [
+          "2022-03-06",
+          "2022-03-07",
+          "2022-03-08",
+          "2022-03-09",
+          "2022-03-10"
+        ],
+        "people_number": 1,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 4200,
+        "query": "Could you put together a 5-day travel plan starting in Charlotte and visiting 2 cities in New Jersey? The dates of travel are from March 6th to March 10th, 2022, and I have a budget of $4,200.",
+        "level": "easy"
+      },
+      "request": {
+        "query": "Could you put together a 5-day travel plan starting in Charlotte and visiting 2 cities in New Jersey? The dates of travel are from March 6th to March 10th, 2022, and I have a budget of $4,200.",
+        "origin": "Charlotte",
+        "destination": "New Jersey",
+        "startDate": "2022-03-06",
+        "days": 5,
+        "people": 1,
+        "budget": 4200,
+        "evalIdx": 34
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 40,
+      "level": "easy",
+      "days": 5,
+      "label": {
+        "org": "Sun Valley",
+        "dest": "California",
+        "days": 5,
+        "visiting_city_number": 2,
+        "date": [
+          "2022-03-22",
+          "2022-03-23",
+          "2022-03-24",
+          "2022-03-25",
+          "2022-03-26"
+        ],
+        "people_number": 1,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 2600,
+        "query": "Can you create a 5-day travel plan for me starting in Sun Valley and visiting 2 cities in California from March 22nd to March 26th, 2022? My budget for this trip is $2,600.",
+        "level": "easy"
+      },
+      "request": {
+        "query": "Can you create a 5-day travel plan for me starting in Sun Valley and visiting 2 cities in California from March 22nd to March 26th, 2022? My budget for this trip is $2,600.",
+        "origin": "Sun Valley",
+        "destination": "California",
+        "startDate": "2022-03-22",
+        "days": 5,
+        "people": 1,
+        "budget": 2600,
+        "evalIdx": 40
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 42,
+      "level": "easy",
+      "days": 7,
+      "label": {
+        "org": "Bakersfield",
+        "dest": "Texas",
+        "days": 7,
+        "visiting_city_number": 3,
+        "date": [
+          "2022-03-02",
+          "2022-03-03",
+          "2022-03-04",
+          "2022-03-05",
+          "2022-03-06",
+          "2022-03-07",
+          "2022-03-08"
+        ],
+        "people_number": 1,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 6100,
+        "query": "Could you construct a week-long travel plan for me, beginning in Bakersfield and heading to Texas? This journey spans from March 2nd to March 8th, 2022, and I am aiming to explore 3 unique cities. I have set aside a budget of $6,100 for this trip.",
+        "level": "easy"
+      },
+      "request": {
+        "query": "Could you construct a week-long travel plan for me, beginning in Bakersfield and heading to Texas? This journey spans from March 2nd to March 8th, 2022, and I am aiming to explore 3 unique cities. I have set aside a budget of $6,100 for this trip.",
+        "origin": "Bakersfield",
+        "destination": "Texas",
+        "startDate": "2022-03-02",
+        "days": 7,
+        "people": 1,
+        "budget": 6100,
+        "evalIdx": 42
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 47,
+      "level": "easy",
+      "days": 7,
+      "label": {
+        "org": "Palm Springs",
+        "dest": "Texas",
+        "days": 7,
+        "visiting_city_number": 3,
+        "date": [
+          "2022-03-13",
+          "2022-03-14",
+          "2022-03-15",
+          "2022-03-16",
+          "2022-03-17",
+          "2022-03-18",
+          "2022-03-19"
+        ],
+        "people_number": 1,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 8100,
+        "query": "Could you assist me in creating a travel plan from Palm Springs to Texas that spans 7 days, visiting 3 cities from March 13th to March 19th, 2022? I have set aside a budget of $8,100 for this trip.",
+        "level": "easy"
+      },
+      "request": {
+        "query": "Could you assist me in creating a travel plan from Palm Springs to Texas that spans 7 days, visiting 3 cities from March 13th to March 19th, 2022? I have set aside a budget of $8,100 for this trip.",
+        "origin": "Palm Springs",
+        "destination": "Texas",
+        "startDate": "2022-03-13",
+        "days": 7,
+        "people": 1,
+        "budget": 8100,
+        "evalIdx": 47
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 49,
+      "level": "easy",
+      "days": 7,
+      "label": {
+        "org": "Dallas",
+        "dest": "Nebraska",
+        "days": 7,
+        "visiting_city_number": 3,
+        "date": [
+          "2022-03-07",
+          "2022-03-08",
+          "2022-03-09",
+          "2022-03-10",
+          "2022-03-11",
+          "2022-03-12",
+          "2022-03-13"
+        ],
+        "people_number": 1,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 5600,
+        "query": "Could you formulate a travel itinerary for me? I'm planning a solo trip from Dallas to Nebraska for 7 days, from March 7th to March 13th, 2022. During this trip, I wish to visit 3 different cities within Nebraska. My budget for this trip is $5,600.",
+        "level": "easy"
+      },
+      "request": {
+        "query": "Could you formulate a travel itinerary for me? I'm planning a solo trip from Dallas to Nebraska for 7 days, from March 7th to March 13th, 2022. During this trip, I wish to visit 3 different cities within Nebraska. My budget for this trip is $5,600.",
+        "origin": "Dallas",
+        "destination": "Nebraska",
+        "startDate": "2022-03-07",
+        "days": 7,
+        "people": 1,
+        "budget": 5600,
+        "evalIdx": 49
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 54,
+      "level": "easy",
+      "days": 7,
+      "label": {
+        "org": "Savannah",
+        "dest": "Texas",
+        "days": 7,
+        "visiting_city_number": 3,
+        "date": [
+          "2022-03-24",
+          "2022-03-25",
+          "2022-03-26",
+          "2022-03-27",
+          "2022-03-28",
+          "2022-03-29",
+          "2022-03-30"
+        ],
+        "people_number": 1,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 3200,
+        "query": "Could you generate a 7-day travel plan for me? I'll be leaving from Savannah and plan to visit 3 different cities in Texas from March 24th to March 30th, 2022. My budget for the entire trip is $3,200.",
+        "level": "easy"
+      },
+      "request": {
+        "query": "Could you generate a 7-day travel plan for me? I'll be leaving from Savannah and plan to visit 3 different cities in Texas from March 24th to March 30th, 2022. My budget for the entire trip is $3,200.",
+        "origin": "Savannah",
+        "destination": "Texas",
+        "startDate": "2022-03-24",
+        "days": 7,
+        "people": 1,
+        "budget": 3200,
+        "evalIdx": 54
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 56,
+      "level": "easy",
+      "days": 7,
+      "label": {
+        "org": "Los Angeles",
+        "dest": "Florida",
+        "days": 7,
+        "visiting_city_number": 3,
+        "date": [
+          "2022-03-22",
+          "2022-03-23",
+          "2022-03-24",
+          "2022-03-25",
+          "2022-03-26",
+          "2022-03-27",
+          "2022-03-28"
+        ],
+        "people_number": 1,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 4700,
+        "query": "I need to plan a 7-day solo trip starting in Los Angeles and including visits to 3 different cities in Florida, from March 22nd to March 28th, 2022. The budget for this trip should not exceed $4,700.",
+        "level": "easy"
+      },
+      "request": {
+        "query": "I need to plan a 7-day solo trip starting in Los Angeles and including visits to 3 different cities in Florida, from March 22nd to March 28th, 2022. The budget for this trip should not exceed $4,700.",
+        "origin": "Los Angeles",
+        "destination": "Florida",
+        "startDate": "2022-03-22",
+        "days": 7,
+        "people": 1,
+        "budget": 4700,
+        "evalIdx": 56
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 60,
+      "level": "easy",
+      "days": 7,
+      "label": {
+        "org": "Billings",
+        "dest": "Texas",
+        "days": 7,
+        "visiting_city_number": 3,
+        "date": [
+          "2022-03-25",
+          "2022-03-26",
+          "2022-03-27",
+          "2022-03-28",
+          "2022-03-29",
+          "2022-03-30",
+          "2022-03-31"
+        ],
+        "people_number": 1,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 8500,
+        "query": "Could you assist in planning a 7-day trip for one person starting from Billings and visiting 3 cities in Texas between March 25th and March 31st, 2022? The budget for this trip is set at $8,500.",
+        "level": "easy"
+      },
+      "request": {
+        "query": "Could you assist in planning a 7-day trip for one person starting from Billings and visiting 3 cities in Texas between March 25th and March 31st, 2022? The budget for this trip is set at $8,500.",
+        "origin": "Billings",
+        "destination": "Texas",
+        "startDate": "2022-03-25",
+        "days": 7,
+        "people": 1,
+        "budget": 8500,
+        "evalIdx": 60
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 61,
+      "level": "medium",
+      "days": 3,
+      "label": {
+        "org": "New York",
+        "dest": "Reno",
+        "days": 3,
+        "visiting_city_number": 1,
+        "date": [
+          "2022-03-14",
+          "2022-03-15",
+          "2022-03-16"
+        ],
+        "people_number": 4,
+        "local_constraint": {
+          "house rule": "children under 10",
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 11300,
+        "query": "Could you construct a 3-day travel plan, starting in New York and ending in Reno, for 4 people, including children under 10, from March 14th to March 16th, 2022? Our budget for this trip is set at $11,300. We require accommodations suitable for children under 10.",
+        "level": "medium"
+      },
+      "request": {
+        "query": "Could you construct a 3-day travel plan, starting in New York and ending in Reno, for 4 people, including children under 10, from March 14th to March 16th, 2022? Our budget for this trip is set at $11,300. We require accommodations suitable for children under 10.",
+        "origin": "New York",
+        "destination": "Reno",
+        "startDate": "2022-03-14",
+        "days": 3,
+        "people": 4,
+        "budget": 11300,
+        "evalIdx": 61,
+        "constraints": {
+          "houseRule": "children under 10"
+        }
+      },
+      "peerTest": true
+    },
+    {
+      "idx": 63,
+      "level": "medium",
+      "days": 3,
+      "label": {
+        "org": "Salt Lake City",
+        "dest": "Twin Falls",
+        "days": 3,
+        "visiting_city_number": 1,
+        "date": [
+          "2022-03-25",
+          "2022-03-26",
+          "2022-03-27"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": [
+            "Chinese",
+            "Mexican"
+          ],
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 1600,
+        "query": "Can you help me put together a 3-day travel plan for 2 people, departing from Salt Lake City and heading to Twin Falls, taking place from March 25th to March 27th, 2022? Our budget is $1,600. Regarding dining options, we are interested in enjoying both Chinese and Mexican meals.",
+        "level": "medium"
+      },
+      "request": {
+        "query": "Can you help me put together a 3-day travel plan for 2 people, departing from Salt Lake City and heading to Twin Falls, taking place from March 25th to March 27th, 2022? Our budget is $1,600. Regarding dining options, we are interested in enjoying both Chinese and Mexican meals.",
+        "origin": "Salt Lake City",
+        "destination": "Twin Falls",
+        "startDate": "2022-03-25",
+        "days": 3,
+        "people": 2,
+        "budget": 1600,
+        "evalIdx": 63,
+        "constraints": {
+          "cuisines": [
+            "Chinese",
+            "Mexican"
+          ]
+        }
+      },
+      "peerTest": true
+    },
+    {
+      "idx": 64,
+      "level": "medium",
+      "days": 3,
+      "label": {
+        "org": "Salt Lake City",
+        "dest": "Burbank",
+        "days": 3,
+        "visiting_city_number": 1,
+        "date": [
+          "2022-03-12",
+          "2022-03-13",
+          "2022-03-14"
+        ],
+        "people_number": 7,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": "entire room",
+          "transportation": null
+        },
+        "budget": 7600,
+        "query": "Please plan a 3-day trip for a group of 7 people from Salt Lake City to Burbank, with the journey taking place from March 12th to March 14th, 2022. During our time in Burbank, we wish to visit a solitary city. Our new budget is $7,600 for the trip. For accommodations, we would like to have entire rooms.",
+        "level": "medium"
+      },
+      "request": {
+        "query": "Please plan a 3-day trip for a group of 7 people from Salt Lake City to Burbank, with the journey taking place from March 12th to March 14th, 2022. During our time in Burbank, we wish to visit a solitary city. Our new budget is $7,600 for the trip. For accommodations, we would like to have entire rooms.",
+        "origin": "Salt Lake City",
+        "destination": "Burbank",
+        "startDate": "2022-03-12",
+        "days": 3,
+        "people": 7,
+        "budget": 7600,
+        "evalIdx": 64,
+        "constraints": {
+          "roomType": "entire room"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 66,
+      "level": "medium",
+      "days": 3,
+      "label": {
+        "org": "Manchester",
+        "dest": "Charlotte",
+        "days": 3,
+        "visiting_city_number": 1,
+        "date": [
+          "2022-03-29",
+          "2022-03-30",
+          "2022-03-31"
+        ],
+        "people_number": 5,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": "entire room",
+          "transportation": null
+        },
+        "budget": 4800,
+        "query": "Could you please design a 3-day travel plan for a group of 5, departing from Manchester and heading to Charlotte, from March 29th to March 31st, 2022? Our budget is set at $4,800 and we would prefer to have entire rooms for our accommodations.",
+        "level": "medium"
+      },
+      "request": {
+        "query": "Could you please design a 3-day travel plan for a group of 5, departing from Manchester and heading to Charlotte, from March 29th to March 31st, 2022? Our budget is set at $4,800 and we would prefer to have entire rooms for our accommodations.",
+        "origin": "Manchester",
+        "destination": "Charlotte",
+        "startDate": "2022-03-29",
+        "days": 3,
+        "people": 5,
+        "budget": 4800,
+        "evalIdx": 66,
+        "constraints": {
+          "roomType": "entire room"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 70,
+      "level": "medium",
+      "days": 3,
+      "label": {
+        "org": "Valparaiso",
+        "dest": "Belleville",
+        "days": 3,
+        "visiting_city_number": 1,
+        "date": [
+          "2022-03-03",
+          "2022-03-04",
+          "2022-03-05"
+        ],
+        "people_number": 8,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": [
+            "Chinese",
+            "American"
+          ],
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 6600,
+        "query": "Could you create a 3-day travel itinerary for a group of 8, departing from Valparaiso and moving to Belleville? We will be traveling from March 3rd to March 5th, 2022. Our total budget for this trip is $6,600. We fancy Chinese and American cuisines for our meals during this trip.",
+        "level": "medium"
+      },
+      "request": {
+        "query": "Could you create a 3-day travel itinerary for a group of 8, departing from Valparaiso and moving to Belleville? We will be traveling from March 3rd to March 5th, 2022. Our total budget for this trip is $6,600. We fancy Chinese and American cuisines for our meals during this trip.",
+        "origin": "Valparaiso",
+        "destination": "Belleville",
+        "startDate": "2022-03-03",
+        "days": 3,
+        "people": 8,
+        "budget": 6600,
+        "evalIdx": 70,
+        "constraints": {
+          "cuisines": [
+            "Chinese",
+            "American"
+          ]
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 78,
+      "level": "medium",
+      "days": 3,
+      "label": {
+        "org": "Chicago",
+        "dest": "Albuquerque",
+        "days": 3,
+        "visiting_city_number": 1,
+        "date": [
+          "2022-03-16",
+          "2022-03-17",
+          "2022-03-18"
+        ],
+        "people_number": 3,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": "private room",
+          "transportation": null
+        },
+        "budget": 1600,
+        "query": "Please create a 3-day travel plan for a party of 3. We will be departing from Chicago and heading to Albuquerque, from March 16th to March 18th, 2022. Our budget is approximately $1,600. As for our accommodations, we would appreciate private rooms.",
+        "level": "medium"
+      },
+      "request": {
+        "query": "Please create a 3-day travel plan for a party of 3. We will be departing from Chicago and heading to Albuquerque, from March 16th to March 18th, 2022. Our budget is approximately $1,600. As for our accommodations, we would appreciate private rooms.",
+        "origin": "Chicago",
+        "destination": "Albuquerque",
+        "startDate": "2022-03-16",
+        "days": 3,
+        "people": 3,
+        "budget": 1600,
+        "evalIdx": 78,
+        "constraints": {
+          "roomType": "private room"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 80,
+      "level": "medium",
+      "days": 3,
+      "label": {
+        "org": "Atlanta",
+        "dest": "Chicago",
+        "days": 3,
+        "visiting_city_number": 1,
+        "date": [
+          "2022-03-24",
+          "2022-03-25",
+          "2022-03-26"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": "entire room",
+          "transportation": null
+        },
+        "budget": 1900,
+        "query": "I need assistance with organizing a 3-day trip for two people from Atlanta to Chicago, visiting just one city at the destination. The journey starts on March 24th and ends on March 26th, 2022. The revised budget for this trip is $1,900. We require accommodations that will provide us with entire rooms for our stay. Could you please help with this?",
+        "level": "medium"
+      },
+      "request": {
+        "query": "I need assistance with organizing a 3-day trip for two people from Atlanta to Chicago, visiting just one city at the destination. The journey starts on March 24th and ends on March 26th, 2022. The revised budget for this trip is $1,900. We require accommodations that will provide us with entire rooms for our stay. Could you please help with this?",
+        "origin": "Atlanta",
+        "destination": "Chicago",
+        "startDate": "2022-03-24",
+        "days": 3,
+        "people": 2,
+        "budget": 1900,
+        "evalIdx": 80,
+        "constraints": {
+          "roomType": "entire room"
+        }
+      },
+      "peerTest": true
+    },
+    {
+      "idx": 85,
+      "level": "medium",
+      "days": 5,
+      "label": {
+        "org": "Salt Lake City",
+        "dest": "Texas",
+        "days": 5,
+        "visiting_city_number": 2,
+        "date": [
+          "2022-03-14",
+          "2022-03-15",
+          "2022-03-16",
+          "2022-03-17",
+          "2022-03-18"
+        ],
+        "people_number": 8,
+        "local_constraint": {
+          "house rule": "visitors",
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 12000,
+        "query": "Can you create a 5-day travel itinerary for me? We are a group of 8 starting from Salt Lake City and intend to visit 2 cities in Texas from March 14th to March 18th, 2022. Our budget has been updated to $12,000. We require our accommodations to have a visitors-friendly house rule.",
+        "level": "medium"
+      },
+      "request": {
+        "query": "Can you create a 5-day travel itinerary for me? We are a group of 8 starting from Salt Lake City and intend to visit 2 cities in Texas from March 14th to March 18th, 2022. Our budget has been updated to $12,000. We require our accommodations to have a visitors-friendly house rule.",
+        "origin": "Salt Lake City",
+        "destination": "Texas",
+        "startDate": "2022-03-14",
+        "days": 5,
+        "people": 8,
+        "budget": 12000,
+        "evalIdx": 85,
+        "constraints": {
+          "houseRule": "visitors"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 86,
+      "level": "medium",
+      "days": 5,
+      "label": {
+        "org": "Newark",
+        "dest": "Wisconsin",
+        "days": 5,
+        "visiting_city_number": 2,
+        "date": [
+          "2022-03-13",
+          "2022-03-14",
+          "2022-03-15",
+          "2022-03-16",
+          "2022-03-17"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": "shared room",
+          "transportation": null
+        },
+        "budget": 2700,
+        "query": "Could you create a 5-day travel plan for two people, beginning in Newark and visiting 2 cities in Wisconsin from March 13th to March 17th, 2022? Our budget is set at $2,700 and we prefer to stay in shared rooms.",
+        "level": "medium"
+      },
+      "request": {
+        "query": "Could you create a 5-day travel plan for two people, beginning in Newark and visiting 2 cities in Wisconsin from March 13th to March 17th, 2022? Our budget is set at $2,700 and we prefer to stay in shared rooms.",
+        "origin": "Newark",
+        "destination": "Wisconsin",
+        "startDate": "2022-03-13",
+        "days": 5,
+        "people": 2,
+        "budget": 2700,
+        "evalIdx": 86,
+        "constraints": {
+          "roomType": "shared room"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 91,
+      "level": "medium",
+      "days": 5,
+      "label": {
+        "org": "Omaha",
+        "dest": "Michigan",
+        "days": 5,
+        "visiting_city_number": 2,
+        "date": [
+          "2022-03-19",
+          "2022-03-20",
+          "2022-03-21",
+          "2022-03-22",
+          "2022-03-23"
+        ],
+        "people_number": 3,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": "private room",
+          "transportation": null
+        },
+        "budget": 7500,
+        "query": "Can you please generate a 5-day travel plan for a party of 3, departing from Omaha and visiting 2 cities in Michigan, with a journey taking place from March 19th to March 23rd, 2022? Our budget is $7,500. Our accommodation requirements are private rooms.",
+        "level": "medium"
+      },
+      "request": {
+        "query": "Can you please generate a 5-day travel plan for a party of 3, departing from Omaha and visiting 2 cities in Michigan, with a journey taking place from March 19th to March 23rd, 2022? Our budget is $7,500. Our accommodation requirements are private rooms.",
+        "origin": "Omaha",
+        "destination": "Michigan",
+        "startDate": "2022-03-19",
+        "days": 5,
+        "people": 3,
+        "budget": 7500,
+        "evalIdx": 91,
+        "constraints": {
+          "roomType": "private room"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 92,
+      "level": "medium",
+      "days": 5,
+      "label": {
+        "org": "New Orleans",
+        "dest": "Florida",
+        "days": 5,
+        "visiting_city_number": 2,
+        "date": [
+          "2022-03-12",
+          "2022-03-13",
+          "2022-03-14",
+          "2022-03-15",
+          "2022-03-16"
+        ],
+        "people_number": 3,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": "entire room",
+          "transportation": null
+        },
+        "budget": 4200,
+        "query": "Can you design a 5-day travel plan for a group of 3? We wish to start in New Orleans and visit 2 cities in Florida from March 12th to March 16th, 2022. We've set a new budget of $4,200 for the trip. For our stay, we'd prefer to have entire rooms as our accommodations.",
+        "level": "medium"
+      },
+      "request": {
+        "query": "Can you design a 5-day travel plan for a group of 3? We wish to start in New Orleans and visit 2 cities in Florida from March 12th to March 16th, 2022. We've set a new budget of $4,200 for the trip. For our stay, we'd prefer to have entire rooms as our accommodations.",
+        "origin": "New Orleans",
+        "destination": "Florida",
+        "startDate": "2022-03-12",
+        "days": 5,
+        "people": 3,
+        "budget": 4200,
+        "evalIdx": 92,
+        "constraints": {
+          "roomType": "entire room"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 95,
+      "level": "medium",
+      "days": 5,
+      "label": {
+        "org": "Fayetteville",
+        "dest": "New York",
+        "days": 5,
+        "visiting_city_number": 2,
+        "date": [
+          "2022-03-25",
+          "2022-03-26",
+          "2022-03-27",
+          "2022-03-28",
+          "2022-03-29"
+        ],
+        "people_number": 8,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": [
+            "American",
+            "Mexican"
+          ],
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 6900,
+        "query": "Could you create a travel plan for a party of 8 departing from Fayetteville and heading to New York for 5 days, which will cover 2 cities between March 25th and March 29th, 2022? We have a maximum budget of $6,900. We are particularly interested in experiencing American and Mexican cuisines during our stay.",
+        "level": "medium"
+      },
+      "request": {
+        "query": "Could you create a travel plan for a party of 8 departing from Fayetteville and heading to New York for 5 days, which will cover 2 cities between March 25th and March 29th, 2022? We have a maximum budget of $6,900. We are particularly interested in experiencing American and Mexican cuisines during our stay.",
+        "origin": "Fayetteville",
+        "destination": "New York",
+        "startDate": "2022-03-25",
+        "days": 5,
+        "people": 8,
+        "budget": 6900,
+        "evalIdx": 95,
+        "constraints": {
+          "cuisines": [
+            "American",
+            "Mexican"
+          ]
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 99,
+      "level": "medium",
+      "days": 5,
+      "label": {
+        "org": "Lake Charles",
+        "dest": "Texas",
+        "days": 5,
+        "visiting_city_number": 2,
+        "date": [
+          "2022-03-04",
+          "2022-03-05",
+          "2022-03-06",
+          "2022-03-07",
+          "2022-03-08"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": "parties",
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 4600,
+        "query": "We need to create a travel plan for 2 people departing from Lake Charles and visiting 2 cities in Texas. The trip will last for 5 days, starting from March 4th to March 8th, 2022. The budget is set at $4,600. In terms of accommodations, we prefer places where parties are allowed.",
+        "level": "medium"
+      },
+      "request": {
+        "query": "We need to create a travel plan for 2 people departing from Lake Charles and visiting 2 cities in Texas. The trip will last for 5 days, starting from March 4th to March 8th, 2022. The budget is set at $4,600. In terms of accommodations, we prefer places where parties are allowed.",
+        "origin": "Lake Charles",
+        "destination": "Texas",
+        "startDate": "2022-03-04",
+        "days": 5,
+        "people": 2,
+        "budget": 4600,
+        "evalIdx": 99,
+        "constraints": {
+          "houseRule": "parties"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 104,
+      "level": "medium",
+      "days": 7,
+      "label": {
+        "org": "Tulsa",
+        "dest": "Missouri",
+        "days": 7,
+        "visiting_city_number": 3,
+        "date": [
+          "2022-03-14",
+          "2022-03-15",
+          "2022-03-16",
+          "2022-03-17",
+          "2022-03-18",
+          "2022-03-19",
+          "2022-03-20"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": "private room",
+          "transportation": null
+        },
+        "budget": 8800,
+        "query": "Can you help me create a one-week travel itinerary for two people, starting in Tulsa and visiting three different cities in Missouri from March 14th till March 20th, 2022? Our budget is $8,800 and we would like to have private rooms for our accommodations.",
+        "level": "medium"
+      },
+      "request": {
+        "query": "Can you help me create a one-week travel itinerary for two people, starting in Tulsa and visiting three different cities in Missouri from March 14th till March 20th, 2022? Our budget is $8,800 and we would like to have private rooms for our accommodations.",
+        "origin": "Tulsa",
+        "destination": "Missouri",
+        "startDate": "2022-03-14",
+        "days": 7,
+        "people": 2,
+        "budget": 8800,
+        "evalIdx": 104,
+        "constraints": {
+          "roomType": "private room"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 105,
+      "level": "medium",
+      "days": 7,
+      "label": {
+        "org": "Monterey",
+        "dest": "Texas",
+        "days": 7,
+        "visiting_city_number": 3,
+        "date": [
+          "2022-03-09",
+          "2022-03-10",
+          "2022-03-11",
+          "2022-03-12",
+          "2022-03-13",
+          "2022-03-14",
+          "2022-03-15"
+        ],
+        "people_number": 4,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": [
+            "French",
+            "Chinese"
+          ],
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 15600,
+        "query": "Could you construct a 7-day travel itinerary for a group of 4, beginning in Monterey and exploring 3 cities in Texas from March 9th to March 15th, 2022? We've allocated a budget of $15,600 for this trip. Food-wise, we're particularly interested in trying out French and Chinese cuisines.",
+        "level": "medium"
+      },
+      "request": {
+        "query": "Could you construct a 7-day travel itinerary for a group of 4, beginning in Monterey and exploring 3 cities in Texas from March 9th to March 15th, 2022? We've allocated a budget of $15,600 for this trip. Food-wise, we're particularly interested in trying out French and Chinese cuisines.",
+        "origin": "Monterey",
+        "destination": "Texas",
+        "startDate": "2022-03-09",
+        "days": 7,
+        "people": 4,
+        "budget": 15600,
+        "evalIdx": 105,
+        "constraints": {
+          "cuisines": [
+            "French",
+            "Chinese"
+          ]
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 107,
+      "level": "medium",
+      "days": 7,
+      "label": {
+        "org": "Washington",
+        "dest": "Indiana",
+        "days": 7,
+        "visiting_city_number": 3,
+        "date": [
+          "2022-03-23",
+          "2022-03-24",
+          "2022-03-25",
+          "2022-03-26",
+          "2022-03-27",
+          "2022-03-28",
+          "2022-03-29"
+        ],
+        "people_number": 5,
+        "local_constraint": {
+          "house rule": "children under 10",
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 23800,
+        "query": "Can you help me design a week-long travel itinerary for a group of 5, departing from Washington and visiting 3 different cities in Indiana? The trip should last from March 23rd to March 29th, 2022, and our budget is set at $23,800. It's important to note that our accommodations need to be suitable for children under 10 years of age.",
+        "level": "medium"
+      },
+      "request": {
+        "query": "Can you help me design a week-long travel itinerary for a group of 5, departing from Washington and visiting 3 different cities in Indiana? The trip should last from March 23rd to March 29th, 2022, and our budget is set at $23,800. It's important to note that our accommodations need to be suitable for children under 10 years of age.",
+        "origin": "Washington",
+        "destination": "Indiana",
+        "startDate": "2022-03-23",
+        "days": 7,
+        "people": 5,
+        "budget": 23800,
+        "evalIdx": 107,
+        "constraints": {
+          "houseRule": "children under 10"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 110,
+      "level": "medium",
+      "days": 7,
+      "label": {
+        "org": "Miami",
+        "dest": "California",
+        "days": 7,
+        "visiting_city_number": 3,
+        "date": [
+          "2022-03-08",
+          "2022-03-09",
+          "2022-03-10",
+          "2022-03-11",
+          "2022-03-12",
+          "2022-03-13",
+          "2022-03-14"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": [
+            "Mexican",
+            "American"
+          ],
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 7200,
+        "query": "Can you help me create a 7-day travel itinerary for 2 people, starting from Miami, visiting 3 different cities in California from March 8th to March 14th, 2022? Our budget for the trip is $7,200. We enjoy Mexican and American cuisine.",
+        "level": "medium"
+      },
+      "request": {
+        "query": "Can you help me create a 7-day travel itinerary for 2 people, starting from Miami, visiting 3 different cities in California from March 8th to March 14th, 2022? Our budget for the trip is $7,200. We enjoy Mexican and American cuisine.",
+        "origin": "Miami",
+        "destination": "California",
+        "startDate": "2022-03-08",
+        "days": 7,
+        "people": 2,
+        "budget": 7200,
+        "evalIdx": 110,
+        "constraints": {
+          "cuisines": [
+            "Mexican",
+            "American"
+          ]
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 113,
+      "level": "medium",
+      "days": 7,
+      "label": {
+        "org": "Marquette",
+        "dest": "Michigan",
+        "days": 7,
+        "visiting_city_number": 3,
+        "date": [
+          "2022-03-06",
+          "2022-03-07",
+          "2022-03-08",
+          "2022-03-09",
+          "2022-03-10",
+          "2022-03-11",
+          "2022-03-12"
+        ],
+        "people_number": 5,
+        "local_constraint": {
+          "house rule": "children under 10",
+          "cuisine": null,
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 14600,
+        "query": "Please assist in devising a week-long travel plan for a party of 5. We will depart from Marquette with the aim of visiting 3 cities in Michigan between March 6th and March 12th, 2022. Our budget is now set at $14,600. We should emphasize that our accommodations must be suitable for children under 10.",
+        "level": "medium"
+      },
+      "request": {
+        "query": "Please assist in devising a week-long travel plan for a party of 5. We will depart from Marquette with the aim of visiting 3 cities in Michigan between March 6th and March 12th, 2022. Our budget is now set at $14,600. We should emphasize that our accommodations must be suitable for children under 10.",
+        "origin": "Marquette",
+        "destination": "Michigan",
+        "startDate": "2022-03-06",
+        "days": 7,
+        "people": 5,
+        "budget": 14600,
+        "evalIdx": 113,
+        "constraints": {
+          "houseRule": "children under 10"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 117,
+      "level": "medium",
+      "days": 7,
+      "label": {
+        "org": "Rockford",
+        "dest": "Florida",
+        "days": 7,
+        "visiting_city_number": 3,
+        "date": [
+          "2022-03-08",
+          "2022-03-09",
+          "2022-03-10",
+          "2022-03-11",
+          "2022-03-12",
+          "2022-03-13",
+          "2022-03-14"
+        ],
+        "people_number": 8,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": null,
+          "room type": "entire room",
+          "transportation": null
+        },
+        "budget": 17000,
+        "query": "Could you create a 7-day travel plan for a group of 8, starting from Rockford and visiting 3 cities in Florida from March 8th to March 14th, 2022? The budget allocated for this trip is $17,000. The accommodation preference is to have entire rooms for the group.",
+        "level": "medium"
+      },
+      "request": {
+        "query": "Could you create a 7-day travel plan for a group of 8, starting from Rockford and visiting 3 cities in Florida from March 8th to March 14th, 2022? The budget allocated for this trip is $17,000. The accommodation preference is to have entire rooms for the group.",
+        "origin": "Rockford",
+        "destination": "Florida",
+        "startDate": "2022-03-08",
+        "days": 7,
+        "people": 8,
+        "budget": 17000,
+        "evalIdx": 117,
+        "constraints": {
+          "roomType": "entire room"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 118,
+      "level": "medium",
+      "days": 7,
+      "label": {
+        "org": "St. Louis",
+        "dest": "Pennsylvania",
+        "days": 7,
+        "visiting_city_number": 3,
+        "date": [
+          "2022-03-23",
+          "2022-03-24",
+          "2022-03-25",
+          "2022-03-26",
+          "2022-03-27",
+          "2022-03-28",
+          "2022-03-29"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": [
+            "Indian",
+            "American"
+          ],
+          "room type": null,
+          "transportation": null
+        },
+        "budget": 7200,
+        "query": "We are looking for a 7-day trip from St. Louis to Pennsylvania, touring 3 cities from the 23rd to the 29th of March, 2022. We are two people with a budget of $7,200. On our trip, we would like to try Indian and American cuisine.",
+        "level": "medium"
+      },
+      "request": {
+        "query": "We are looking for a 7-day trip from St. Louis to Pennsylvania, touring 3 cities from the 23rd to the 29th of March, 2022. We are two people with a budget of $7,200. On our trip, we would like to try Indian and American cuisine.",
+        "origin": "St. Louis",
+        "destination": "Pennsylvania",
+        "startDate": "2022-03-23",
+        "days": 7,
+        "people": 2,
+        "budget": 7200,
+        "evalIdx": 118,
+        "constraints": {
+          "cuisines": [
+            "Indian",
+            "American"
+          ]
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 123,
+      "level": "hard",
+      "days": 3,
+      "label": {
+        "org": "Nashville",
+        "dest": "Detroit",
+        "days": 3,
+        "visiting_city_number": 1,
+        "date": [
+          "2022-03-15",
+          "2022-03-16",
+          "2022-03-17"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": "smoking",
+          "cuisine": null,
+          "room type": "not shared room",
+          "transportation": "no self-driving"
+        },
+        "budget": 2200,
+        "query": "Could you assist in creating a 3-day travel plan for a duo, starting from Nashville and going to Detroit from March 15th to March 17th, 2022? Our budget is set at $2,200. We require accommodations that permit smoking and are looking for rooms that are not shared. We would prefer not to drive ourselves during this trip.",
+        "level": "hard"
+      },
+      "request": {
+        "query": "Could you assist in creating a 3-day travel plan for a duo, starting from Nashville and going to Detroit from March 15th to March 17th, 2022? Our budget is set at $2,200. We require accommodations that permit smoking and are looking for rooms that are not shared. We would prefer not to drive ourselves during this trip.",
+        "origin": "Nashville",
+        "destination": "Detroit",
+        "startDate": "2022-03-15",
+        "days": 3,
+        "people": 2,
+        "budget": 2200,
+        "evalIdx": 123,
+        "constraints": {
+          "houseRule": "smoking",
+          "roomType": "not shared room",
+          "transportation": "no self-driving"
+        }
+      },
+      "peerTest": true
+    },
+    {
+      "idx": 124,
+      "level": "hard",
+      "days": 3,
+      "label": {
+        "org": "Atlanta",
+        "dest": "Knoxville",
+        "days": 3,
+        "visiting_city_number": 1,
+        "date": [
+          "2022-03-29",
+          "2022-03-30",
+          "2022-03-31"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": "children under 10",
+          "cuisine": null,
+          "room type": "private room",
+          "transportation": "no self-driving"
+        },
+        "budget": 1000,
+        "query": "Can you assist in creating a travel plan that commences in Atlanta, heading to Knoxville for a duration of 3 days, from March 29th to March 31st, 2022. For our accommodations, we are aiming for private rooms that accommodate children under the age of 10. Please note that we'll not be engaging in any self-driving. Overall, we are hoping to stay within a budget of $1,000.",
+        "level": "hard"
+      },
+      "request": {
+        "query": "Can you assist in creating a travel plan that commences in Atlanta, heading to Knoxville for a duration of 3 days, from March 29th to March 31st, 2022. For our accommodations, we are aiming for private rooms that accommodate children under the age of 10. Please note that we'll not be engaging in any self-driving. Overall, we are hoping to stay within a budget of $1,000.",
+        "origin": "Atlanta",
+        "destination": "Knoxville",
+        "startDate": "2022-03-29",
+        "days": 3,
+        "people": 2,
+        "budget": 1000,
+        "evalIdx": 124,
+        "constraints": {
+          "houseRule": "children under 10",
+          "roomType": "private room",
+          "transportation": "no self-driving"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 125,
+      "level": "hard",
+      "days": 3,
+      "label": {
+        "org": "New York",
+        "dest": "Charleston",
+        "days": 3,
+        "visiting_city_number": 1,
+        "date": [
+          "2022-03-19",
+          "2022-03-20",
+          "2022-03-21"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": "smoking",
+          "cuisine": [
+            "French",
+            "Mediterranean",
+            "Mexican",
+            "Chinese"
+          ],
+          "room type": "not shared room",
+          "transportation": null
+        },
+        "budget": 1600,
+        "query": "Can you please generate a 3-day travel plan for 2 people departing from New York and traveling to Charleston from March 19th to March 21st, 2022? Our budget is set at $1,600. We require accommodations that allow smoking and should not be shared rooms. We have a preference for French, Mediterranean, Mexican, and Chinese cuisines during our trip.",
+        "level": "hard"
+      },
+      "request": {
+        "query": "Can you please generate a 3-day travel plan for 2 people departing from New York and traveling to Charleston from March 19th to March 21st, 2022? Our budget is set at $1,600. We require accommodations that allow smoking and should not be shared rooms. We have a preference for French, Mediterranean, Mexican, and Chinese cuisines during our trip.",
+        "origin": "New York",
+        "destination": "Charleston",
+        "startDate": "2022-03-19",
+        "days": 3,
+        "people": 2,
+        "budget": 1600,
+        "evalIdx": 125,
+        "constraints": {
+          "houseRule": "smoking",
+          "cuisines": [
+            "French",
+            "Mediterranean",
+            "Mexican",
+            "Chinese"
+          ],
+          "roomType": "not shared room"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 133,
+      "level": "hard",
+      "days": 3,
+      "label": {
+        "org": "Houston",
+        "dest": "Pensacola",
+        "days": 3,
+        "visiting_city_number": 1,
+        "date": [
+          "2022-03-12",
+          "2022-03-13",
+          "2022-03-14"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": "smoking",
+          "cuisine": null,
+          "room type": "not shared room",
+          "transportation": "no flight"
+        },
+        "budget": 1100,
+        "query": "Consider a travel plan departing from Houston to Pensacola for a period of 3 days, from March 12th to 14th, 2022. The plan should cater to 2 people with a maximum budget of $1,100. Please ensure that our accommodations permit smoking and offer non-shared rooms. Our preferred mode of transportation is not flight-based.",
+        "level": "hard"
+      },
+      "request": {
+        "query": "Consider a travel plan departing from Houston to Pensacola for a period of 3 days, from March 12th to 14th, 2022. The plan should cater to 2 people with a maximum budget of $1,100. Please ensure that our accommodations permit smoking and offer non-shared rooms. Our preferred mode of transportation is not flight-based.",
+        "origin": "Houston",
+        "destination": "Pensacola",
+        "startDate": "2022-03-12",
+        "days": 3,
+        "people": 2,
+        "budget": 1100,
+        "evalIdx": 133,
+        "constraints": {
+          "houseRule": "smoking",
+          "roomType": "not shared room",
+          "transportation": "no flight"
+        }
+      },
+      "peerTest": true
+    },
+    {
+      "idx": 136,
+      "level": "hard",
+      "days": 3,
+      "label": {
+        "org": "West Palm Beach",
+        "dest": "White Plains",
+        "days": 3,
+        "visiting_city_number": 1,
+        "date": [
+          "2022-03-05",
+          "2022-03-06",
+          "2022-03-07"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": null,
+          "cuisine": [
+            "Mexican",
+            "Chinese",
+            "Mediterranean",
+            "American"
+          ],
+          "room type": "not shared room",
+          "transportation": "no self-driving"
+        },
+        "budget": 2600,
+        "query": "Could you help create a 3-day travel plan for two people? We're traveling from West Palm Beach to White Plains, visiting only one city from March 5th to March 7th, 2022. We have a budget of $2,600. For our accommodations, we'd like rooms that are not shared. We are not planning on self-driving and will be reliant on public transportation. Cuisines we are interested in trying include Mexican, Chinese, Mediterranean, and American.",
+        "level": "hard"
+      },
+      "request": {
+        "query": "Could you help create a 3-day travel plan for two people? We're traveling from West Palm Beach to White Plains, visiting only one city from March 5th to March 7th, 2022. We have a budget of $2,600. For our accommodations, we'd like rooms that are not shared. We are not planning on self-driving and will be reliant on public transportation. Cuisines we are interested in trying include Mexican, Chinese, Mediterranean, and American.",
+        "origin": "West Palm Beach",
+        "destination": "White Plains",
+        "startDate": "2022-03-05",
+        "days": 3,
+        "people": 2,
+        "budget": 2600,
+        "evalIdx": 136,
+        "constraints": {
+          "cuisines": [
+            "Mexican",
+            "Chinese",
+            "Mediterranean",
+            "American"
+          ],
+          "roomType": "not shared room",
+          "transportation": "no self-driving"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 138,
+      "level": "hard",
+      "days": 3,
+      "label": {
+        "org": "Elmira",
+        "dest": "Detroit",
+        "days": 3,
+        "visiting_city_number": 1,
+        "date": [
+          "2022-03-25",
+          "2022-03-26",
+          "2022-03-27"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": "pets",
+          "cuisine": [
+            "French",
+            "Mexican",
+            "American",
+            "Mediterranean"
+          ],
+          "room type": "entire room",
+          "transportation": null
+        },
+        "budget": 2200,
+        "query": "Can you assist in creating a 3-day travel itinerary for two people, beginning in Elmira and ending in Detroit from March 25th to March 27th, 2022? We have a budget of $2,200. For our stay, we would like to have entire rooms and they need to be pet-friendly. Regarding food, we would love to experience French, Mexican, American, and Mediterranean cuisines during our trip.",
+        "level": "hard"
+      },
+      "request": {
+        "query": "Can you assist in creating a 3-day travel itinerary for two people, beginning in Elmira and ending in Detroit from March 25th to March 27th, 2022? We have a budget of $2,200. For our stay, we would like to have entire rooms and they need to be pet-friendly. Regarding food, we would love to experience French, Mexican, American, and Mediterranean cuisines during our trip.",
+        "origin": "Elmira",
+        "destination": "Detroit",
+        "startDate": "2022-03-25",
+        "days": 3,
+        "people": 2,
+        "budget": 2200,
+        "evalIdx": 138,
+        "constraints": {
+          "houseRule": "pets",
+          "cuisines": [
+            "French",
+            "Mexican",
+            "American",
+            "Mediterranean"
+          ],
+          "roomType": "entire room"
+        }
+      },
+      "peerTest": true
+    },
+    {
+      "idx": 141,
+      "level": "hard",
+      "days": 5,
+      "label": {
+        "org": "Las Vegas",
+        "dest": "Texas",
+        "days": 5,
+        "visiting_city_number": 2,
+        "date": [
+          "2022-03-13",
+          "2022-03-14",
+          "2022-03-15",
+          "2022-03-16",
+          "2022-03-17"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": "pets",
+          "cuisine": [
+            "American",
+            "Indian",
+            "Mediterranean",
+            "Mexican"
+          ],
+          "room type": "not shared room",
+          "transportation": null
+        },
+        "budget": 3700,
+        "query": "Could you assist with a 5-day travel plan for a duo beginning from Las Vegas and proceeding to visit 2 cities within Texas, from March 13th to March 17th, 2022? Our budget is now set at $3,700. We require accommodations that allow pets and should ideally be non-shared rooms. In regards to cuisine, we'd like to taste American, Indian, Mediterranean, and Mexican dishes throughout our journey.",
+        "level": "hard"
+      },
+      "request": {
+        "query": "Could you assist with a 5-day travel plan for a duo beginning from Las Vegas and proceeding to visit 2 cities within Texas, from March 13th to March 17th, 2022? Our budget is now set at $3,700. We require accommodations that allow pets and should ideally be non-shared rooms. In regards to cuisine, we'd like to taste American, Indian, Mediterranean, and Mexican dishes throughout our journey.",
+        "origin": "Las Vegas",
+        "destination": "Texas",
+        "startDate": "2022-03-13",
+        "days": 5,
+        "people": 2,
+        "budget": 3700,
+        "evalIdx": 141,
+        "constraints": {
+          "houseRule": "pets",
+          "cuisines": [
+            "American",
+            "Indian",
+            "Mediterranean",
+            "Mexican"
+          ],
+          "roomType": "not shared room"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 142,
+      "level": "hard",
+      "days": 5,
+      "label": {
+        "org": "Washington",
+        "dest": "California",
+        "days": 5,
+        "visiting_city_number": 2,
+        "date": [
+          "2022-03-14",
+          "2022-03-15",
+          "2022-03-16",
+          "2022-03-17",
+          "2022-03-18"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": "visitors",
+          "cuisine": [
+            "Chinese",
+            "Mexican",
+            "American",
+            "Italian"
+          ],
+          "room type": "not shared room",
+          "transportation": null
+        },
+        "budget": 4600,
+        "query": "Could you create a 5-day travel itinerary for two people starting in Washington and visiting 2 cities in California from March 14th to March 18th, 2022? The budget for this trip is $4,600. We are food lovers with a preference for Chinese, Mexican, American, and Italian cuisines. As for our accommodations, we require non-shared rooms and places that welcome visitors. Transportation details are currently flexible.",
+        "level": "hard"
+      },
+      "request": {
+        "query": "Could you create a 5-day travel itinerary for two people starting in Washington and visiting 2 cities in California from March 14th to March 18th, 2022? The budget for this trip is $4,600. We are food lovers with a preference for Chinese, Mexican, American, and Italian cuisines. As for our accommodations, we require non-shared rooms and places that welcome visitors. Transportation details are currently flexible.",
+        "origin": "Washington",
+        "destination": "California",
+        "startDate": "2022-03-14",
+        "days": 5,
+        "people": 2,
+        "budget": 4600,
+        "evalIdx": 142,
+        "constraints": {
+          "houseRule": "visitors",
+          "cuisines": [
+            "Chinese",
+            "Mexican",
+            "American",
+            "Italian"
+          ],
+          "roomType": "not shared room"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 144,
+      "level": "hard",
+      "days": 5,
+      "label": {
+        "org": "Charlotte",
+        "dest": "Wisconsin",
+        "days": 5,
+        "visiting_city_number": 2,
+        "date": [
+          "2022-03-18",
+          "2022-03-19",
+          "2022-03-20",
+          "2022-03-21",
+          "2022-03-22"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": "children under 10",
+          "cuisine": null,
+          "room type": "private room",
+          "transportation": "no flight"
+        },
+        "budget": 2500,
+        "query": "Could you suggest a 5-day travel itinerary for 2, leaving from Charlotte and visiting 2 cities in Wisconsin from March 18th to March 22nd, 2022? Our travel budget is set at $2,500. We will be traveling with children under 10, so our accommodations must be child-friendly and provide private rooms. Kindly ensure no flights are involved in the transportation planning.",
+        "level": "hard"
+      },
+      "request": {
+        "query": "Could you suggest a 5-day travel itinerary for 2, leaving from Charlotte and visiting 2 cities in Wisconsin from March 18th to March 22nd, 2022? Our travel budget is set at $2,500. We will be traveling with children under 10, so our accommodations must be child-friendly and provide private rooms. Kindly ensure no flights are involved in the transportation planning.",
+        "origin": "Charlotte",
+        "destination": "Wisconsin",
+        "startDate": "2022-03-18",
+        "days": 5,
+        "people": 2,
+        "budget": 2500,
+        "evalIdx": 144,
+        "constraints": {
+          "houseRule": "children under 10",
+          "roomType": "private room",
+          "transportation": "no flight"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 148,
+      "level": "hard",
+      "days": 5,
+      "label": {
+        "org": "Minneapolis",
+        "dest": "Tennessee",
+        "days": 5,
+        "visiting_city_number": 2,
+        "date": [
+          "2022-03-02",
+          "2022-03-03",
+          "2022-03-04",
+          "2022-03-05",
+          "2022-03-06"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": "smoking",
+          "cuisine": null,
+          "room type": "not shared room",
+          "transportation": "no flight"
+        },
+        "budget": 2000,
+        "query": "Could you help design a travel itinerary for 2 people, starting in Minneapolis and visiting 2 cities in Tennessee, spanning from March 2nd to March 6th, 2022? Our budget is set at $2,000. We will not be considering flight as a mode of transportation and would like to have non-shared rooms for accommodation. Also, we'd prefer smoking-friendly accommodations, as we are smokers.",
+        "level": "hard"
+      },
+      "request": {
+        "query": "Could you help design a travel itinerary for 2 people, starting in Minneapolis and visiting 2 cities in Tennessee, spanning from March 2nd to March 6th, 2022? Our budget is set at $2,000. We will not be considering flight as a mode of transportation and would like to have non-shared rooms for accommodation. Also, we'd prefer smoking-friendly accommodations, as we are smokers.",
+        "origin": "Minneapolis",
+        "destination": "Tennessee",
+        "startDate": "2022-03-02",
+        "days": 5,
+        "people": 2,
+        "budget": 2000,
+        "evalIdx": 148,
+        "constraints": {
+          "houseRule": "smoking",
+          "roomType": "not shared room",
+          "transportation": "no flight"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 150,
+      "level": "hard",
+      "days": 5,
+      "label": {
+        "org": "Cedar Rapids",
+        "dest": "Texas",
+        "days": 5,
+        "visiting_city_number": 2,
+        "date": [
+          "2022-03-11",
+          "2022-03-12",
+          "2022-03-13",
+          "2022-03-14",
+          "2022-03-15"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": "visitors",
+          "cuisine": [
+            "Mediterranean",
+            "Indian",
+            "Italian",
+            "Chinese"
+          ],
+          "room type": null,
+          "transportation": "no flight"
+        },
+        "budget": 2400,
+        "query": "Could you arrange a 5-day travel plan for two individuals, leaving from Cedar Rapids and visiting two cities in Texas from March 11th until March 15th, 2022? Our budget is set at $2,400. Our accommodations must allow visitors. Regarding dining, we enjoy Mediterranean, Indian, Italian, and Chinese cuisines. And please ensure that our travels do not involve any flights, as we prefer other modes of transportation.",
+        "level": "hard"
+      },
+      "request": {
+        "query": "Could you arrange a 5-day travel plan for two individuals, leaving from Cedar Rapids and visiting two cities in Texas from March 11th until March 15th, 2022? Our budget is set at $2,400. Our accommodations must allow visitors. Regarding dining, we enjoy Mediterranean, Indian, Italian, and Chinese cuisines. And please ensure that our travels do not involve any flights, as we prefer other modes of transportation.",
+        "origin": "Cedar Rapids",
+        "destination": "Texas",
+        "startDate": "2022-03-11",
+        "days": 5,
+        "people": 2,
+        "budget": 2400,
+        "evalIdx": 150,
+        "constraints": {
+          "houseRule": "visitors",
+          "cuisines": [
+            "Mediterranean",
+            "Indian",
+            "Italian",
+            "Chinese"
+          ],
+          "transportation": "no flight"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 152,
+      "level": "hard",
+      "days": 5,
+      "label": {
+        "org": "Sun Valley",
+        "dest": "California",
+        "days": 5,
+        "visiting_city_number": 2,
+        "date": [
+          "2022-03-14",
+          "2022-03-15",
+          "2022-03-16",
+          "2022-03-17",
+          "2022-03-18"
+        ],
+        "people_number": 7,
+        "local_constraint": {
+          "house rule": "parties",
+          "cuisine": [
+            "Mediterranean",
+            "American",
+            "French",
+            "Indian"
+          ],
+          "room type": null,
+          "transportation": "no flight"
+        },
+        "budget": 11400,
+        "query": "Could you plan a 5-day travel itinerary for a group of 7? We're set to depart from Sun Valley and aim to visit 2 cities in California from March 14th to March 18th, 2022. Our budget is now set at $11,400. In terms of accommodations, it is crucial that they allow parties. We also prefer to not fly between locations. On our trip, we look forward to enjoying a variety of cuisines, including Mediterranean, American, French, and Indian.",
+        "level": "hard"
+      },
+      "request": {
+        "query": "Could you plan a 5-day travel itinerary for a group of 7? We're set to depart from Sun Valley and aim to visit 2 cities in California from March 14th to March 18th, 2022. Our budget is now set at $11,400. In terms of accommodations, it is crucial that they allow parties. We also prefer to not fly between locations. On our trip, we look forward to enjoying a variety of cuisines, including Mediterranean, American, French, and Indian.",
+        "origin": "Sun Valley",
+        "destination": "California",
+        "startDate": "2022-03-14",
+        "days": 5,
+        "people": 7,
+        "budget": 11400,
+        "evalIdx": 152,
+        "constraints": {
+          "houseRule": "parties",
+          "cuisines": [
+            "Mediterranean",
+            "American",
+            "French",
+            "Indian"
+          ],
+          "transportation": "no flight"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 155,
+      "level": "hard",
+      "days": 5,
+      "label": {
+        "org": "Boston",
+        "dest": "New York",
+        "days": 5,
+        "visiting_city_number": 2,
+        "date": [
+          "2022-03-07",
+          "2022-03-08",
+          "2022-03-09",
+          "2022-03-10",
+          "2022-03-11"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": "parties",
+          "cuisine": null,
+          "room type": "not shared room",
+          "transportation": "no flight"
+        },
+        "budget": 2700,
+        "query": "Can you plan a 5-day travel itinerary from Boston to New York for two people, visiting 2 different cities between March 7th and March 11th, 2022? Our budget is now set at $2,700 for this trip. Please note that we require accommodations that allow parties, and we would like rooms that are not shared. Lastly, for our travel, we'd prefer not to fly.",
+        "level": "hard"
+      },
+      "request": {
+        "query": "Can you plan a 5-day travel itinerary from Boston to New York for two people, visiting 2 different cities between March 7th and March 11th, 2022? Our budget is now set at $2,700 for this trip. Please note that we require accommodations that allow parties, and we would like rooms that are not shared. Lastly, for our travel, we'd prefer not to fly.",
+        "origin": "Boston",
+        "destination": "New York",
+        "startDate": "2022-03-07",
+        "days": 5,
+        "people": 2,
+        "budget": 2700,
+        "evalIdx": 155,
+        "constraints": {
+          "houseRule": "parties",
+          "roomType": "not shared room",
+          "transportation": "no flight"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 162,
+      "level": "hard",
+      "days": 7,
+      "label": {
+        "org": "Houston",
+        "dest": "Tennessee",
+        "days": 7,
+        "visiting_city_number": 3,
+        "date": [
+          "2022-03-21",
+          "2022-03-22",
+          "2022-03-23",
+          "2022-03-24",
+          "2022-03-25",
+          "2022-03-26",
+          "2022-03-27"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": "smoking",
+          "cuisine": null,
+          "room type": "private room",
+          "transportation": "no self-driving"
+        },
+        "budget": 8200,
+        "query": "Could you design a one-week travel itinerary for two, departing from Houston and touring three cities in Tennessee from March 21st to March 27th, 2022? Our budget is now $8,200. We require accommodations that allow smoking and should ideally be private rooms. As for transportation, we would prefer not to self-drive.",
+        "level": "hard"
+      },
+      "request": {
+        "query": "Could you design a one-week travel itinerary for two, departing from Houston and touring three cities in Tennessee from March 21st to March 27th, 2022? Our budget is now $8,200. We require accommodations that allow smoking and should ideally be private rooms. As for transportation, we would prefer not to self-drive.",
+        "origin": "Houston",
+        "destination": "Tennessee",
+        "startDate": "2022-03-21",
+        "days": 7,
+        "people": 2,
+        "budget": 8200,
+        "evalIdx": 162,
+        "constraints": {
+          "houseRule": "smoking",
+          "roomType": "private room",
+          "transportation": "no self-driving"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 163,
+      "level": "hard",
+      "days": 7,
+      "label": {
+        "org": "Chattanooga",
+        "dest": "Georgia",
+        "days": 7,
+        "visiting_city_number": 3,
+        "date": [
+          "2022-03-09",
+          "2022-03-10",
+          "2022-03-11",
+          "2022-03-12",
+          "2022-03-13",
+          "2022-03-14",
+          "2022-03-15"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": "visitors",
+          "cuisine": null,
+          "room type": "not shared room",
+          "transportation": "no flight"
+        },
+        "budget": 6900,
+        "query": "We're seeking a 7-day travel plan for two persons, starting from Chattanooga and covering three different cities in Georgia. The travel dates are set between March 9th to March 15th, 2022. Our new budget is $6,900. We require accommodations that are neither shared nor subject to visitor restrictions and should be private rooms. For transportation, we'd rather avoid air travel.",
+        "level": "hard"
+      },
+      "request": {
+        "query": "We're seeking a 7-day travel plan for two persons, starting from Chattanooga and covering three different cities in Georgia. The travel dates are set between March 9th to March 15th, 2022. Our new budget is $6,900. We require accommodations that are neither shared nor subject to visitor restrictions and should be private rooms. For transportation, we'd rather avoid air travel.",
+        "origin": "Chattanooga",
+        "destination": "Georgia",
+        "startDate": "2022-03-09",
+        "days": 7,
+        "people": 2,
+        "budget": 6900,
+        "evalIdx": 163,
+        "constraints": {
+          "houseRule": "visitors",
+          "roomType": "not shared room",
+          "transportation": "no flight"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 165,
+      "level": "hard",
+      "days": 7,
+      "label": {
+        "org": "Salt Lake City",
+        "dest": "California",
+        "days": 7,
+        "visiting_city_number": 3,
+        "date": [
+          "2022-03-25",
+          "2022-03-26",
+          "2022-03-27",
+          "2022-03-28",
+          "2022-03-29",
+          "2022-03-30",
+          "2022-03-31"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": "smoking",
+          "cuisine": null,
+          "room type": "private room",
+          "transportation": "no self-driving"
+        },
+        "budget": 4600,
+        "query": "Could you generate a 7-day travel itinerary for 2 people? We would be leaving Salt Lake City and aim to visit 3 cities in California between March 25th and March 31st, 2022. We have a new budget of $4,600. When selecting accommodations, we require private rooms and it is important that smoking is permitted. As for transportation, we do not plan on self-driving.",
+        "level": "hard"
+      },
+      "request": {
+        "query": "Could you generate a 7-day travel itinerary for 2 people? We would be leaving Salt Lake City and aim to visit 3 cities in California between March 25th and March 31st, 2022. We have a new budget of $4,600. When selecting accommodations, we require private rooms and it is important that smoking is permitted. As for transportation, we do not plan on self-driving.",
+        "origin": "Salt Lake City",
+        "destination": "California",
+        "startDate": "2022-03-25",
+        "days": 7,
+        "people": 2,
+        "budget": 4600,
+        "evalIdx": 165,
+        "constraints": {
+          "houseRule": "smoking",
+          "roomType": "private room",
+          "transportation": "no self-driving"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 170,
+      "level": "hard",
+      "days": 7,
+      "label": {
+        "org": "Seattle",
+        "dest": "Florida",
+        "days": 7,
+        "visiting_city_number": 3,
+        "date": [
+          "2022-03-17",
+          "2022-03-18",
+          "2022-03-19",
+          "2022-03-20",
+          "2022-03-21",
+          "2022-03-22",
+          "2022-03-23"
+        ],
+        "people_number": 4,
+        "local_constraint": {
+          "house rule": "parties",
+          "cuisine": null,
+          "room type": "entire room",
+          "transportation": "no self-driving"
+        },
+        "budget": 14700,
+        "query": "Could you propose a one-week travel itinerary for 4 people, leaving from Seattle and heading to Florida from March 17th to March 23rd, 2022? We plan to visit 3 different cities in Florida. Our budget is set at $14,700. We require accommodations that allow parties, and we prefer to rent entire rooms. We also would prefer to avoid driving ourselves during this trip.",
+        "level": "hard"
+      },
+      "request": {
+        "query": "Could you propose a one-week travel itinerary for 4 people, leaving from Seattle and heading to Florida from March 17th to March 23rd, 2022? We plan to visit 3 different cities in Florida. Our budget is set at $14,700. We require accommodations that allow parties, and we prefer to rent entire rooms. We also would prefer to avoid driving ourselves during this trip.",
+        "origin": "Seattle",
+        "destination": "Florida",
+        "startDate": "2022-03-17",
+        "days": 7,
+        "people": 4,
+        "budget": 14700,
+        "evalIdx": 170,
+        "constraints": {
+          "houseRule": "parties",
+          "roomType": "entire room",
+          "transportation": "no self-driving"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 171,
+      "level": "hard",
+      "days": 7,
+      "label": {
+        "org": "Baton Rouge",
+        "dest": "Texas",
+        "days": 7,
+        "visiting_city_number": 3,
+        "date": [
+          "2022-03-17",
+          "2022-03-18",
+          "2022-03-19",
+          "2022-03-20",
+          "2022-03-21",
+          "2022-03-22",
+          "2022-03-23"
+        ],
+        "people_number": 6,
+        "local_constraint": {
+          "house rule": "children under 10",
+          "cuisine": null,
+          "room type": "entire room",
+          "transportation": "no self-driving"
+        },
+        "budget": 14600,
+        "query": "Could you help develop a week-long travel itinerary suitable for a group of 6 people, departing from Baton Rouge and planning to visit 3 different cities in Texas? The travel dates are set from March 17th to March 23rd, 2022. Our travel budget has been adjusted to $14,600. Bearing in mind that we have children under ten years old, our accommodations need to allow young children and we prefer to occupy entire rooms. We also prefer not to self-drive during this trip.",
+        "level": "hard"
+      },
+      "request": {
+        "query": "Could you help develop a week-long travel itinerary suitable for a group of 6 people, departing from Baton Rouge and planning to visit 3 different cities in Texas? The travel dates are set from March 17th to March 23rd, 2022. Our travel budget has been adjusted to $14,600. Bearing in mind that we have children under ten years old, our accommodations need to allow young children and we prefer to occupy entire rooms. We also prefer not to self-drive during this trip.",
+        "origin": "Baton Rouge",
+        "destination": "Texas",
+        "startDate": "2022-03-17",
+        "days": 7,
+        "people": 6,
+        "budget": 14600,
+        "evalIdx": 171,
+        "constraints": {
+          "houseRule": "children under 10",
+          "roomType": "entire room",
+          "transportation": "no self-driving"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 173,
+      "level": "hard",
+      "days": 7,
+      "label": {
+        "org": "Fort Lauderdale",
+        "dest": "Louisiana",
+        "days": 7,
+        "visiting_city_number": 3,
+        "date": [
+          "2022-03-08",
+          "2022-03-09",
+          "2022-03-10",
+          "2022-03-11",
+          "2022-03-12",
+          "2022-03-13",
+          "2022-03-14"
+        ],
+        "people_number": 2,
+        "local_constraint": {
+          "house rule": "children under 10",
+          "cuisine": null,
+          "room type": "entire room",
+          "transportation": "no flight"
+        },
+        "budget": 4400,
+        "query": "I am interested in a 7-day travel plan for two people, starting from Fort Lauderdale and covering three cities in Louisiana from March 8th to March 14th, 2022. We have a budget of $4,400. We'd like accommodations that house children under 10 and we'd prefer to have entire rooms to ourselves. Also, we'd like to avoid flights as a mode of transportation for this journey.",
+        "level": "hard"
+      },
+      "request": {
+        "query": "I am interested in a 7-day travel plan for two people, starting from Fort Lauderdale and covering three cities in Louisiana from March 8th to March 14th, 2022. We have a budget of $4,400. We'd like accommodations that house children under 10 and we'd prefer to have entire rooms to ourselves. Also, we'd like to avoid flights as a mode of transportation for this journey.",
+        "origin": "Fort Lauderdale",
+        "destination": "Louisiana",
+        "startDate": "2022-03-08",
+        "days": 7,
+        "people": 2,
+        "budget": 4400,
+        "evalIdx": 173,
+        "constraints": {
+          "houseRule": "children under 10",
+          "roomType": "entire room",
+          "transportation": "no flight"
+        }
+      },
+      "peerTest": false
+    },
+    {
+      "idx": 179,
+      "level": "hard",
+      "days": 7,
+      "label": {
+        "org": "Newark",
+        "dest": "Florida",
+        "days": 7,
+        "visiting_city_number": 3,
+        "date": [
+          "2022-03-18",
+          "2022-03-19",
+          "2022-03-20",
+          "2022-03-21",
+          "2022-03-22",
+          "2022-03-23",
+          "2022-03-24"
+        ],
+        "people_number": 3,
+        "local_constraint": {
+          "house rule": "parties",
+          "cuisine": null,
+          "room type": "entire room",
+          "transportation": "no self-driving"
+        },
+        "budget": 10400,
+        "query": "Can you generate a one-week travel itinerary for a group of 3 from Newark to Florida covering 3 cities from March 18th to March 24th, 2022? Our budget is $10,400. We require accommodations that are entire rooms. Although we won't be self-driving, we'd prefer locations that allow parties.",
+        "level": "hard"
+      },
+      "request": {
+        "query": "Can you generate a one-week travel itinerary for a group of 3 from Newark to Florida covering 3 cities from March 18th to March 24th, 2022? Our budget is $10,400. We require accommodations that are entire rooms. Although we won't be self-driving, we'd prefer locations that allow parties.",
+        "origin": "Newark",
+        "destination": "Florida",
+        "startDate": "2022-03-18",
+        "days": 7,
+        "people": 3,
+        "budget": 10400,
+        "evalIdx": 179,
+        "constraints": {
+          "houseRule": "parties",
+          "roomType": "entire room",
+          "transportation": "no self-driving"
+        }
+      },
+      "peerTest": false
+    }
+  ]
+}
