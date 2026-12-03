@@ -180,6 +180,7 @@ const SYSTEM_PROMPT = [
   'The trip starts at the origin and must end back at the origin on the last day.',
   'A 3-day trip visits 1 city, a 5-day trip visits 2 cities and a 7-day trip visits 3 cities. If the destination is a state, use citiesInState and pick cities in that state.',
   'Day 1 starts with travel from the origin. Use the same place to stay every night in a city. There is no accommodation on the last day.',
+  'Every day without travel needs breakfast, lunch, dinner and at least one attraction.',
   'Do not use the same restaurant twice. Use groupCost / groupCostPerNight / selfDrivingCost / taxiCost from the tools as the cost, so every cost is the total for the whole group.',
   'Keep the total cost within the budget and follow every rule in the request (room type, house rule, transportation, cuisines).',
   'When the budget is tight, compare flight, self-driving and taxi with getDistance, and look for cheaper restaurants and places to stay.',
@@ -230,7 +231,9 @@ async function runTool(tools, name, input, people) {
     return result.map((f) => ({ ...f, groupCost: flightCost(f.price, people) }));
   }
   if (name === 'searchAccommodations') {
-    return result.map((a) => ({ ...a, groupCostPerNight: nightCost(a.price, people, a.maxOccupancy) }));
+    return result
+      .filter((a) => a.houseRules)
+      .map((a) => ({ ...a, groupCostPerNight: nightCost(a.price, people, a.maxOccupancy) }));
   }
   if (name === 'searchRestaurants') {
     return result.map((r) => ({ ...r, groupCost: mealCost(r.avgCost, people) }));
@@ -269,6 +272,16 @@ function checkPlan(plan, request) {
   }
   if (rule === 'no self-driving' && modes.includes('self-driving')) {
     problems.push('The traveller asked for no self-driving, but the plan uses self-driving.');
+  }
+
+  for (const day of plan.days) {
+    if (day.currentCity.startsWith('from ')) continue;
+    if (!(day.breakfast && day.lunch && day.dinner)) {
+      problems.push(`Day ${day.day} has no travel, so it needs breakfast, lunch and dinner.`);
+    }
+    if (!day.attractions || day.attractions.length === 0) {
+      problems.push(`Day ${day.day} has no travel, so it needs at least one attraction.`);
+    }
   }
 
   const meals = [];
