@@ -52,6 +52,7 @@ router.post('/', async (req, res, next) => {
       notes: result.notes || [],
       planner: result.planner,
       durationMs: Date.now() - startTime,
+      log: result.log,
     });
     res.status(201).location('/api/plans/' + plan._id).json(plan);
   } catch (err) {

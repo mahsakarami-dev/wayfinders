@@ -184,6 +184,9 @@ const SYSTEM_PROMPT = [
   'When the plan is ready, call submitPlan. If submitPlan returns problems, fix them and call submitPlan again.',
 ].join('\n');
 
+const BASELINE_NOTE =
+  'In this run you have no search tools. Plan from your own knowledge and call submitPlan once.';
+
 function tripMessage(request) {
   const lines = [
     'Plan this trip:',
@@ -285,15 +288,19 @@ function costInDollars(log) {
 async function planTrip(request, tools) {
   const client = new Anthropic();
   const startTime = Date.now();
+  const mode = request.mode === 'baseline' ? 'baseline' : 'agent';
+  const toolList = mode === 'baseline' ? [SUBMIT_PLAN_TOOL] : [...SEARCH_TOOLS, SUBMIT_PLAN_TOOL];
+  const system = mode === 'baseline' ? SYSTEM_PROMPT + '\n' + BASELINE_NOTE : SYSTEM_PROMPT;
+  const maxRepairs = mode === 'baseline' ? 0 : MAX_REPAIRS;
   const messages = [{ role: 'user', content: tripMessage(request) }];
-  const log = { model: MODEL, toolCalls: [], tokensIn: 0, tokensOut: 0, repairRounds: 0 };
+  const log = { mode: mode, model: MODEL, toolCalls: [], tokensIn: 0, tokensOut: 0, repairRounds: 0 };
 
   for (let round = 0; round < MAX_ROUNDS; round++) {
     const response = await client.messages.create({
       model: MODEL,
       max_tokens: 16000,
-      system: SYSTEM_PROMPT,
-      tools: [...SEARCH_TOOLS, SUBMIT_PLAN_TOOL],
+      system: system,
+      tools: toolList,
       messages: messages,
     });
 
@@ -321,7 +328,7 @@ async function planTrip(request, tools) {
 
       if (use.name === 'submitPlan') {
         const problems = checkPlan(use.input, request);
-        if (problems.length === 0 || log.repairRounds >= MAX_REPAIRS) {
+        if (problems.length === 0 || log.repairRounds >= maxRepairs) {
           finalPlan = use.input;
           problemsLeft = problems;
           results.push({ type: 'tool_result', tool_use_id: use.id, content: 'Plan received.' });
@@ -352,7 +359,7 @@ async function planTrip(request, tools) {
         days: finalPlan.days,
         status: problemsLeft.length === 0 ? 'complete' : 'partial',
         notes: [...(finalPlan.notes || []), ...problemsLeft],
-        planner: { name: 'llm-agent', model: MODEL },
+        planner: { name: mode === 'baseline' ? 'llm-baseline' : 'llm-agent', model: MODEL },
         log: log,
       };
     }
