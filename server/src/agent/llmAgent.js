@@ -256,7 +256,10 @@ function checkPlan(plan, request) {
 
   const total = calculateTotals(plan.days).total;
   if (total > request.budget) {
-    problems.push(`The total cost is $${total}, which is $${roundToCents(total - request.budget)} over the $${request.budget} budget.`);
+    problems.push(
+      `The total cost is $${total}, which is $${roundToCents(total - request.budget)} over the $${request.budget} budget. ` +
+        'To save money, check getDistance for self-driving or taxi instead of flights, and look for cheaper restaurants and places to stay.'
+    );
   }
 
   const rule = (request.constraints || {}).transportation;
