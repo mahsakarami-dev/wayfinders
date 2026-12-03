@@ -14,6 +14,7 @@ const MODEL = 'claude-haiku-5-5';
 const DOLLARS_PER_MILLION_TOKENS = { input: 0.1, output: 0.5 };
 const MAX_ROUNDS = 25;
 const MAX_REPAIRS = 3;
+const MAX_TURNS_WITHOUT_TOOLS = 3;
 
 const ROOM_TYPES = ['entire room', 'private room', 'shared room', 'not shared room'];
 const HOUSE_RULES = ['parties', 'smoking', 'children under 10', 'pets', 'visitors'];
@@ -181,7 +182,9 @@ const SYSTEM_PROMPT = [
   'Day 1 starts with travel from the origin. Use the same place to stay every night in a city. There is no accommodation on the last day.',
   'Do not use the same restaurant twice. Use groupCost / groupCostPerNight / selfDrivingCost / taxiCost from the tools as the cost, so every cost is the total for the whole group.',
   'Keep the total cost within the budget and follow every rule in the request (room type, house rule, transportation, cuisines).',
+  'When the budget is tight, compare flight, self-driving and taxi with getDistance, and look for cheaper restaurants and places to stay.',
   'When the plan is ready, call submitPlan. If submitPlan returns problems, fix them and call submitPlan again.',
+  'The traveller cannot answer questions. If you cannot meet every rule, still submit your best plan and say in notes which rule it breaks.',
 ].join('\n');
 
 const BASELINE_NOTE =
@@ -294,6 +297,7 @@ async function planTrip(request, tools) {
   const maxRepairs = mode === 'baseline' ? 0 : MAX_REPAIRS;
   const messages = [{ role: 'user', content: tripMessage(request) }];
   const log = { mode: mode, model: MODEL, toolCalls: [], tokensIn: 0, tokensOut: 0, repairRounds: 0 };
+  let turnsWithoutTools = 0;
 
   for (let round = 0; round < MAX_ROUNDS; round++) {
     const response = await client.messages.create({
@@ -315,9 +319,17 @@ async function planTrip(request, tools) {
 
     const toolUses = response.content.filter((block) => block.type === 'tool_use');
     if (toolUses.length === 0) {
-      messages.push({ role: 'user', content: 'Please finish by calling submitPlan with the full plan.' });
+      turnsWithoutTools++;
+      if (turnsWithoutTools >= MAX_TURNS_WITHOUT_TOOLS) {
+        throw new Error('Claude stopped without submitting a plan.');
+      }
+      messages.push({
+        role: 'user',
+        content: 'The traveller cannot reply. Call submitPlan now with your best plan and list any broken rule in notes.',
+      });
       continue;
     }
+    turnsWithoutTools = 0;
 
     const results = [];
     let finalPlan = null;
