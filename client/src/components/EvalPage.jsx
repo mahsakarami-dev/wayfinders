@@ -1,4 +1,5 @@
-import results from '../evalResults.json'
+import { useEffect, useState } from 'react'
+import { getEvalRuns } from '../api.js'
 
 const ROWS = [
   { key: 'deliveryRate', label: 'Delivery rate', type: 'percent' },
@@ -23,22 +24,23 @@ const CHART_METRICS = [
 ]
 
 const CHART_RUNS = [
-  { key: 'baseline', label: 'Baseline (Claude alone)', color: '#f47230' },
-  { key: 'agent', label: 'Agent (after fix)', color: '#257de0' },
+  { mode: 'baseline', label: 'Baseline (Claude alone)', color: '#f47230' },
+  { mode: 'agent', label: 'Agent (latest run)', color: '#257de0' },
 ]
 
 function format(value, type) {
+  if (value === null || value === undefined) return '–'
   if (type === 'percent') return `${(value * 100).toFixed(1)}%`
   if (type === 'seconds') return `${(value / 1000).toFixed(1)} s`
   if (type === 'dollars') return `$${value.toFixed(2)}`
   return value.toFixed(2)
 }
 
-function findRun(key) {
-  return results.runs.find((run) => run.key === key)
+function latestRun(runs, mode) {
+  return runs.find((run) => run.mode === mode)
 }
 
-function BarChart() {
+function BarChart({ runs }) {
   const width = 640
   const height = 260
   const left = 44
@@ -62,10 +64,10 @@ function BarChart() {
         return (
           <g key={metric.key}>
             {CHART_RUNS.map((run, j) => {
-              const value = findRun(run.key)[metric.key]
+              const value = latestRun(runs, run.mode).metrics[metric.key] || 0
               const x = center - barWidth - 1 + j * (barWidth + 2)
               return (
-                <rect key={run.key} x={x} y={y(value)} width={barWidth} height={Math.max(plotHeight * value, 1)} rx="3" fill={run.color}>
+                <rect key={run.mode} x={x} y={y(value)} width={barWidth} height={Math.max(plotHeight * value, 1)} rx="3" fill={run.color}>
                   <title>{`${run.label} – ${metric.label}: ${format(value, 'percent')}`}</title>
                 </rect>
               )
@@ -79,22 +81,39 @@ function BarChart() {
 }
 
 function EvalPage() {
+  const [runs, setRuns] = useState(null)
+  const [error, setError] = useState(null)
+
+  useEffect(() => {
+    getEvalRuns().then(setRuns).catch(setError)
+  }, [])
+
+  if (error) return <div className="error"><p>{error.message}</p></div>
+  if (!runs) return <p>Loading results…</p>
+
+  const hasBoth = latestRun(runs, 'baseline') && latestRun(runs, 'agent')
+  if (!hasBoth) return <p>No evaluation results yet. Run the evaluation scripts first.</p>
+
+  const newest = runs[0]
+  const columns = [...runs].reverse()
+
   return (
     <section>
       <h2>Evaluation</h2>
       <p>
-        {results.queries} questions from the {results.benchmark}, scored with the official TravelPlanner checks.
-        Model: {results.model}. Run date: {results.date}.
+        {newest.queries} questions from the TravelPlanner benchmark (OSU NLP, ICML 2024), {newest.split} split,
+        scored with the official TravelPlanner checks. Model: {newest.planner.model}.
+        Last run saved: {new Date(newest.createdAt).toLocaleDateString()}.
       </p>
 
       <div className="card">
         <h3>Baseline vs agent</h3>
         <div className="legend">
           {CHART_RUNS.map((run) => (
-            <span key={run.key}><i style={{ background: run.color }} />{run.label}</span>
+            <span key={run.mode}><i style={{ background: run.color }} />{run.label}</span>
           ))}
         </div>
-        <BarChart />
+        <BarChart runs={runs} />
       </div>
 
       <div className="card">
@@ -103,14 +122,14 @@ function EvalPage() {
           <thead>
             <tr>
               <th>Metric</th>
-              {results.runs.map((run) => <th key={run.key}>{run.label}</th>)}
+              {columns.map((run) => <th key={run._id}>{run.label}</th>)}
             </tr>
           </thead>
           <tbody>
             {ROWS.map((row) => (
               <tr key={row.key}>
                 <td>{row.label}</td>
-                {results.runs.map((run) => <td key={run.key}>{format(run[row.key], row.type)}</td>)}
+                {columns.map((run) => <td key={run._id}>{format(run.metrics[row.key], row.type)}</td>)}
               </tr>
             ))}
           </tbody>
