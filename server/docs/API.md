@@ -22,6 +22,7 @@ Every response is JSON unless noted. Errors look like this:
 | 406 | The `Accept` header asks for a format we can't send |
 | 413 | Body bigger than 100 KB |
 | 415 | Body isn't JSON (send `Content-Type: application/json`) |
+| 429 | Too many plans from one IP address in a minute (`POST /api/plans` only) |
 | 500 | A bug or database problem on our side |
 | 502 | The trip planner (AI) failed or returned a broken plan |
 | 503 | Database not connected (health check) |
@@ -67,6 +68,8 @@ Every response is JSON unless noted. Errors look like this:
 | `evalIdx` | only for evaluation runs: the TravelPlanner query number |
 
 Any other field → 400.
+
+**Rate limit:** each IP address can make 10 plans per minute (`PLAN_RATE_LIMIT` in `.env`). After that the API answers 429 with a `Retry-After` header (seconds to wait). Requests with the `X-Admin-Token` header skip the limit, so evaluation runs can send all 60 queries.
 
 **201 response**
 
@@ -165,16 +168,27 @@ Evaluation results for the dashboard, newest first.
 ```json
 {
   "label": "agent v1",
+  "mode": "agent",
   "split": "validation",
   "queries": 60,
   "planner": { "name": "llm-agent", "model": "claude-haiku-5-5" },
   "metrics": { "deliveryRate": 1.0, "commonsenseMicro": 0.72, "commonsenseMacro": 0.2,
-               "hardMicro": 0.45, "hardMacro": 0.3, "finalPassRate": 0.08 },
+               "hardMicro": 0.45, "hardMacro": 0.3, "finalPassRate": 0.08,
+               "hallucinationRate": 0.05, "latencyMedianMs": 21000, "latencyP95Ms": 48000,
+               "costPer100Usd": 3.12, "avgRepairRounds": 1.4 },
+  "perRule": { "Within budget": { "passed": 40, "total": 60 } },
+  "byLevel": { "easy": { "queries": 20, "deliveryRate": 1, "finalPassRate": 0.2 } },
+  "scoringErrors": [],
   "notes": "optional"
 }
 ```
 
-Rates go from **0 to 1** (0.08 = 8%). `label`, `deliveryRate` and `finalPassRate` are required.
+- `label`, `deliveryRate` and `finalPassRate` are required.
+- `mode` is `agent` or `baseline`.
+- Rates (including `hallucinationRate`) go from **0 to 1** (0.08 = 8%).
+- Latency is in milliseconds, `costPer100Usd` is dollars per 100 plans. These can't be negative.
+- Any metric can be `null` if there was no data for it.
+- This is the same shape as the `summary` that `evaluation/score.py` writes, so it can be posted as it is.
 
 ---
 
