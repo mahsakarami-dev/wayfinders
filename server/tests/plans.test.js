@@ -7,10 +7,12 @@ const { startTestDatabase, stopTestDatabase, validTrip } = require('./testDataba
 const TOKEN = 'test-admin-token';
 beforeAll(async () => {
   process.env.ADMIN_TOKEN = TOKEN;
+  process.env.PLAN_RATE_LIMIT = '1000'; // this file makes lots of plans (rateLimit.test.js tests the limit)
   await startTestDatabase();
 });
 afterAll(async () => {
   delete process.env.ADMIN_TOKEN;
+  delete process.env.PLAN_RATE_LIMIT;
   await stopTestDatabase();
 });
 beforeEach(async () => {
