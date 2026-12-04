@@ -3,6 +3,7 @@ const express = require('express');
 const plansRepository = require('../repositories/plansRepository');
 const validate = require('../validation/validate');
 const requireAdmin = require('../middleware/requireAdmin');
+const rateLimit = require('../middleware/rateLimit');
 const planner = require('../agent');
 const { tools } = require('../agent/tools');
 const { calculateTotals } = require('../utils/costs');
@@ -10,8 +11,8 @@ const { toEvaluationRecord, toCsv } = require('../utils/exportFormats');
 
 const router = express.Router();
 
-// POST /api/plans -> 201 Created + the new plan
-router.post('/', async (req, res, next) => {
+// POST /api/plans -> 201 Created + the new plan (429 if one IP sends too many)
+router.post('/', rateLimit, async (req, res, next) => {
   // 415: we can only read JSON bodies.
   if (!req.is('application/json')) {
     return res.status(415).json({ error: 'Send the body as JSON (Content-Type: application/json)' });
