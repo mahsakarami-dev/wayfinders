@@ -1,0 +1,53 @@
+{
+  "benchmark": "TravelPlanner (OSU NLP, ICML 2024), validation split",
+  "date": "2026-12-03",
+  "queries": 60,
+  "model": "claude-haiku-5-5",
+  "runs": [
+    {
+      "key": "baseline",
+      "label": "Baseline (Claude alone)",
+      "deliveryRate": 0.8667,
+      "commonsenseMicro": 0.6062,
+      "commonsenseMacro": 0.0,
+      "hardMicro": 0.0,
+      "hardMacro": 0.0,
+      "finalPassRate": 0.0,
+      "hallucinationRate": 0.6538,
+      "latencyMedianMs": 9011.5,
+      "latencyP95Ms": 37108,
+      "costPer100Usd": 0.1454,
+      "avgRepairRounds": 0
+    },
+    {
+      "key": "agentBefore",
+      "label": "Agent, first run",
+      "deliveryRate": 0.9667,
+      "commonsenseMicro": 0.7771,
+      "commonsenseMacro": 0.1333,
+      "hardMicro": 0.1429,
+      "hardMacro": 0.15,
+      "finalPassRate": 0.1333,
+      "hallucinationRate": 0.4655,
+      "latencyMedianMs": 24376.0,
+      "latencyP95Ms": 68291,
+      "costPer100Usd": 0.8412,
+      "avgRepairRounds": 0.14
+    },
+    {
+      "key": "agent",
+      "label": "Agent, after fix",
+      "deliveryRate": 1.0,
+      "commonsenseMicro": 0.9021,
+      "commonsenseMacro": 0.5667,
+      "hardMicro": 0.7714,
+      "hardMacro": 0.7167,
+      "finalPassRate": 0.55,
+      "hallucinationRate": 0.1667,
+      "latencyMedianMs": 26687.5,
+      "latencyP95Ms": 58496,
+      "costPer100Usd": 0.8758,
+      "avgRepairRounds": 0.23
+    }
+  ]
+}
