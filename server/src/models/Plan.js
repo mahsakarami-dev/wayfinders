@@ -15,6 +15,7 @@ const planSchema = new mongoose.Schema(
     notes: [String],
     planner: { name: String, model: String },
     durationMs: Number,
+    log: Object,
   },
   { versionKey: false, timestamps: true }
 );

@@ -98,6 +98,10 @@
       "type": "integer",
       "minimum": 1,
       "description": "Only for evaluation runs: the TravelPlanner validation query number (idx), so exports line up with the official scorer"
+    },
+    "mode": {
+      "enum": ["agent", "baseline"],
+      "description": "agent (default) uses the search tools; baseline is the LLM alone, with no search tools"
     }
   }
 }
