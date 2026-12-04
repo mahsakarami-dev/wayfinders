@@ -66,3 +66,95 @@ button:disabled {
 .note {
   color: #8a5a00;
 }
+
+nav {
+  display: flex;
+  gap: 8px;
+}
+
+.tab {
+  background: white;
+  color: #1f2328;
+  border: 1px solid #c9ced6;
+}
+
+.tab.active {
+  background: #0b6bcb;
+  color: white;
+  border-color: #0b6bcb;
+}
+
+.chart {
+  width: 100%;
+  height: auto;
+}
+
+.axis {
+  font-size: 12px;
+  fill: #59636e;
+}
+
+.legend {
+  display: flex;
+  gap: 16px;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.legend i {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  margin-right: 6px;
+  vertical-align: -1px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 6px 8px;
+  border-bottom: 1px solid #e3e6ea;
+}
+
+.sample {
+  margin-top: 20px;
+}
+
+select {
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid #c9ced6;
+  border-radius: 6px;
+}
+
+.history tbody tr {
+  cursor: pointer;
+}
+
+.history tbody tr:hover {
+  background: #eef4fb;
+}
+
+.over {
+  color: #8a1c1c;
+}
+
+.pager {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.tab:disabled {
+  color: #9aa3ad;
+  background: white;
+  cursor: default;
+}

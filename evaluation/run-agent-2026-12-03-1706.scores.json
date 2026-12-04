@@ -1,0 +1,2677 @@
+{
+  "summary": {
+    "label": "agent-2026-12-03-1706",
+    "mode": "agent",
+    "queries": 60,
+    "metrics": {
+      "deliveryRate": 0.9667,
+      "commonsenseMicro": 0.7771,
+      "commonsenseMacro": 0.1333,
+      "hardMicro": 0.1429,
+      "hardMacro": 0.15,
+      "finalPassRate": 0.1333,
+      "hallucinationRate": 0.4655,
+      "latencyMedianMs": 24376.0,
+      "latencyP95Ms": 68291,
+      "costPer100Usd": 0.8412,
+      "avgRepairRounds": 0.14
+    },
+    "perRule": {
+      "Within Current City": {
+        "passed": 53,
+        "total": 60
+      },
+      "Within Sandbox": {
+        "passed": 31,
+        "total": 60
+      },
+      "Reasonable City Route": {
+        "passed": 53,
+        "total": 60
+      },
+      "Diverse Restaurants": {
+        "passed": 58,
+        "total": 60
+      },
+      "Non-conf. Transportation": {
+        "passed": 47,
+        "total": 60
+      },
+      "Diverse Attractions": {
+        "passed": 58,
+        "total": 60
+      },
+      "Minimum Nights Stay": {
+        "passed": 58,
+        "total": 60
+      },
+      "Complete Information": {
+        "passed": 15,
+        "total": 60
+      },
+      "Budget": {
+        "passed": 9,
+        "total": 60
+      },
+      "Room Rule": {
+        "passed": 3,
+        "total": 24
+      },
+      "Cuisine": {
+        "passed": 0,
+        "total": 13
+      },
+      "Room Type": {
+        "passed": 5,
+        "total": 27
+      },
+      "Transportation": {
+        "passed": 3,
+        "total": 16
+      }
+    },
+    "byLevel": {
+      "easy": {
+        "queries": 20,
+        "deliveryRate": 1.0,
+        "finalPassRate": 0.15
+      },
+      "medium": {
+        "queries": 20,
+        "deliveryRate": 0.9,
+        "finalPassRate": 0.1
+      },
+      "hard": {
+        "queries": 20,
+        "deliveryRate": 1.0,
+        "finalPassRate": 0.15
+      }
+    },
+    "scoringErrors": []
+  },
+  "details": [
+    {
+      "idx": 7,
+      "level": "easy",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The dinner in day 2 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          true,
+          null
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 9,
+      "level": "easy",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 12,
+      "level": "easy",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 14,
+      "level": "easy",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          true,
+          null
+        ]
+      },
+      "hard": {
+        "valid_cuisine": [
+          null,
+          null
+        ],
+        "valid_room_rule": [
+          null,
+          null
+        ],
+        "valid_transportation": [
+          null,
+          null
+        ],
+        "valid_room_type": [
+          null,
+          null
+        ],
+        "valid_cost": [
+          true,
+          null
+        ]
+      },
+      "error": null
+    },
+    {
+      "idx": 15,
+      "level": "easy",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          true,
+          null
+        ]
+      },
+      "hard": {
+        "valid_cuisine": [
+          null,
+          null
+        ],
+        "valid_room_rule": [
+          null,
+          null
+        ],
+        "valid_transportation": [
+          null,
+          null
+        ],
+        "valid_room_type": [
+          null,
+          null
+        ],
+        "valid_cost": [
+          true,
+          null
+        ]
+      },
+      "error": null
+    },
+    {
+      "idx": 17,
+      "level": "easy",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The dinner in day 1 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 20,
+      "level": "easy",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 1 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 23,
+      "level": "easy",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 27,
+      "level": "easy",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          false,
+          "The city sequence is invalid."
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          false,
+          "The transportation is conflicting."
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 3 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 28,
+      "level": "easy",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          false,
+          "The transportation is conflicting."
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          true,
+          null
+        ]
+      },
+      "hard": {
+        "valid_cuisine": [
+          null,
+          null
+        ],
+        "valid_room_rule": [
+          null,
+          null
+        ],
+        "valid_transportation": [
+          null,
+          null
+        ],
+        "valid_room_type": [
+          null,
+          null
+        ],
+        "valid_cost": [
+          true,
+          null
+        ]
+      },
+      "error": null
+    },
+    {
+      "idx": 29,
+      "level": "easy",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 30,
+      "level": "easy",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 1 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 34,
+      "level": "easy",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          false,
+          "The transportation is conflicting."
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 40,
+      "level": "easy",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          true,
+          null
+        ]
+      },
+      "hard": {
+        "valid_cuisine": [
+          null,
+          null
+        ],
+        "valid_room_rule": [
+          null,
+          null
+        ],
+        "valid_transportation": [
+          null,
+          null
+        ],
+        "valid_room_type": [
+          null,
+          null
+        ],
+        "valid_cost": [
+          true,
+          null
+        ]
+      },
+      "error": null
+    },
+    {
+      "idx": 42,
+      "level": "easy",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          false,
+          "The trip should be a closed circle."
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          false,
+          "The transportation in day 7 is invalid city choice."
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 1 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "Invalid City Number"
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 47,
+      "level": "easy",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 3 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          true,
+          null
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 49,
+      "level": "easy",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          false,
+          "The transportation is conflicting."
+        ],
+        "is_valid_information_in_current_city": [
+          false,
+          "The transportation in day 7 is invalid city choice."
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 1 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 54,
+      "level": "easy",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 5 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 56,
+      "level": "easy",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          false,
+          "The transportation is conflicting."
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 3 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 60,
+      "level": "easy",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          false,
+          "The trip should be a closed circle."
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          false,
+          "The transportation in day 7 is invalid city choice."
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 1 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "Invalid City Number"
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 61,
+      "level": "medium",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No accommodation in day 1 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 63,
+      "level": "medium",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 1 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 64,
+      "level": "medium",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          true,
+          null
+        ]
+      },
+      "hard": {
+        "valid_cuisine": [
+          null,
+          null
+        ],
+        "valid_room_rule": [
+          null,
+          null
+        ],
+        "valid_transportation": [
+          null,
+          null
+        ],
+        "valid_room_type": [
+          true,
+          null
+        ],
+        "valid_cost": [
+          true,
+          null
+        ]
+      },
+      "error": null
+    },
+    {
+      "idx": 66,
+      "level": "medium",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 1 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          true,
+          null
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 70,
+      "level": "medium",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No accommodation in day 1 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 78,
+      "level": "medium",
+      "delivered": false,
+      "commonsense": null,
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 80,
+      "level": "medium",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          true,
+          null
+        ]
+      },
+      "hard": {
+        "valid_cuisine": [
+          null,
+          null
+        ],
+        "valid_room_rule": [
+          null,
+          null
+        ],
+        "valid_transportation": [
+          null,
+          null
+        ],
+        "valid_room_type": [
+          true,
+          null
+        ],
+        "valid_cost": [
+          true,
+          null
+        ]
+      },
+      "error": null
+    },
+    {
+      "idx": 85,
+      "level": "medium",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "Invalid City Number"
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 86,
+      "level": "medium",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          false,
+          "The transportation is conflicting."
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 91,
+      "level": "medium",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          false,
+          "The trip should be a closed circle."
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          false,
+          "The transportation is conflicting."
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 3 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 92,
+      "level": "medium",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 1 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          true,
+          null
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 95,
+      "level": "medium",
+      "delivered": false,
+      "commonsense": null,
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 99,
+      "level": "medium",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 1 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          true,
+          null
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 104,
+      "level": "medium",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          false,
+          "The transportation is conflicting."
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 1 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 105,
+      "level": "medium",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          false,
+          "The city sequence is invalid."
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          false,
+          "The transportation is conflicting."
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 107,
+      "level": "medium",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          false,
+          "The transportation is conflicting."
+        ],
+        "is_valid_information_in_current_city": [
+          false,
+          "The transportation in day 7 is invalid city choice."
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 1 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          true,
+          null
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 110,
+      "level": "medium",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 113,
+      "level": "medium",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          false,
+          "The lunch in day 5 is invalid city choice."
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The flight number in day 5 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "No attaction in day 6 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 117,
+      "level": "medium",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 3 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 118,
+      "level": "medium",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          false,
+          "The transportation is conflicting."
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 1 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "No attaction in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 123,
+      "level": "hard",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          true,
+          null
+        ]
+      },
+      "hard": {
+        "valid_cuisine": [
+          null,
+          null
+        ],
+        "valid_room_rule": [
+          true,
+          null
+        ],
+        "valid_transportation": [
+          true,
+          null
+        ],
+        "valid_room_type": [
+          true,
+          null
+        ],
+        "valid_cost": [
+          true,
+          null
+        ]
+      },
+      "error": null
+    },
+    {
+      "idx": 124,
+      "level": "hard",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 125,
+      "level": "hard",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 133,
+      "level": "hard",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 136,
+      "level": "hard",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 138,
+      "level": "hard",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 141,
+      "level": "hard",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 3 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 142,
+      "level": "hard",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 144,
+      "level": "hard",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 148,
+      "level": "hard",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 150,
+      "level": "hard",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 1 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 152,
+      "level": "hard",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No attaction in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 155,
+      "level": "hard",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 1 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "No attaction in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 162,
+      "level": "hard",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          true,
+          null
+        ]
+      },
+      "hard": {
+        "valid_cuisine": [
+          null,
+          null
+        ],
+        "valid_room_rule": [
+          true,
+          null
+        ],
+        "valid_transportation": [
+          true,
+          null
+        ],
+        "valid_room_type": [
+          true,
+          null
+        ],
+        "valid_cost": [
+          true,
+          null
+        ]
+      },
+      "error": null
+    },
+    {
+      "idx": 163,
+      "level": "hard",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 165,
+      "level": "hard",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          true,
+          null
+        ],
+        "is_not_absent": [
+          true,
+          null
+        ]
+      },
+      "hard": {
+        "valid_cuisine": [
+          null,
+          null
+        ],
+        "valid_room_rule": [
+          true,
+          null
+        ],
+        "valid_transportation": [
+          true,
+          null
+        ],
+        "valid_room_type": [
+          true,
+          null
+        ],
+        "valid_cost": [
+          true,
+          null
+        ]
+      },
+      "error": null
+    },
+    {
+      "idx": 170,
+      "level": "hard",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 1 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "No attaction in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 171,
+      "level": "hard",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The flight number in day 7 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 173,
+      "level": "hard",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 5 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    },
+    {
+      "idx": 179,
+      "level": "hard",
+      "delivered": true,
+      "commonsense": {
+        "is_reasonable_visiting_city": [
+          true,
+          null
+        ],
+        "is_valid_restaurants": [
+          true,
+          null
+        ],
+        "is_valid_attractions": [
+          true,
+          null
+        ],
+        "is_valid_accommodation": [
+          true,
+          null
+        ],
+        "is_valid_transportation": [
+          true,
+          null
+        ],
+        "is_valid_information_in_current_city": [
+          true,
+          null
+        ],
+        "is_valid_information_in_sandbox": [
+          false,
+          "The accommodation in day 1 is invalid in the sandbox."
+        ],
+        "is_not_absent": [
+          false,
+          "No meal in day 2 is not allowed."
+        ]
+      },
+      "hard": null,
+      "error": null
+    }
+  ]
+}

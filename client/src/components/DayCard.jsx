@@ -8,6 +8,7 @@ function Item({ label, item }) {
 
 function DayCard({ day }) {
   const t = day.transportation
+  const attractions = day.attractions || []
   return (
     <div className="card">
       <h3>Day {day.day}: {day.currentCity}</h3>
@@ -20,7 +21,7 @@ function DayCard({ day }) {
         <Item label="Dinner" item={day.dinner} />
         <li>
           <strong>Attractions:</strong>{' '}
-          {day.attractions.length > 0 ? day.attractions.map((a) => a.name).join(', ') : '–'}
+          {attractions.length > 0 ? attractions.map((a) => a.name).join(', ') : '–'}
         </li>
         <Item label="Stay" item={day.accommodation} />
       </ul>
