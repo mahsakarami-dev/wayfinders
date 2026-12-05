@@ -14,22 +14,23 @@ Wayfinders, ITEC 4020 Fall 2026. Each person wrote their own part. The pull requ
 
 Pull requests: #1 `server-side`, #3 `niyoosha/real-data`, #5 `niyoosha/rate-limit-and-eval-fields`, #7 `niyoosha/cleanup`
 
-## Mahsa Karami: front end and evaluation
+## Mahsa Karami: front end, AI agent integration and evaluation
 
 - React client: trip form, plan view, History page, sample trip picker, error messages
 - Evaluation page with the results table and the baseline vs agent chart
+- AI agent integration (`server/src/agent/llmAgent.js`), built on Yeasin's first prototype: connected Claude to the database search tools, added the rule checker and repair loop, baseline mode, the per-request log (tokens, time, cost), and the fixes after the first evaluation run
 - Test set: 60 TravelPlanner validation queries with labels (`evaluation/testset.json`)
 - Scripts to run the test set in agent and baseline mode, score it with the official TravelPlanner checks, and save the results (`evaluation/`)
 - Evaluation runs and scores
 
-Pull requests: #2 `mahsa/frontend`, #6 `mahsa/evaluation`
+Pull requests: #2 `mahsa/frontend`, #4 `yeasinaiintregation` (agent integration commits), #6 `mahsa/evaluation`
 
 Mahsa's commits show under two names, "Mahsa Karami" and "mahsakarami-dev". Both are her account.
 
-## Md Yeasin Khan: AI agent
+## Md Yeasin Khan: AI agent prototype and Claude API setup
 
-- First agent prototype with Claude: connection, flight search tool and tool dispatcher (`AIagent/`)
-- AI agent in `server/src/agent/llmAgent.js`: Claude Haiku 5.5 with the database search tools, a rule checker and a repair loop, plus baseline mode (LLM with no tools)
+- First agent prototype with Claude (`AIagent/`): API connection, a tool-use loop with limits on rounds and tool calls and error results sent back to Claude, a flight search tool, a tool dispatcher and tests. The final agent in `server/src/agent/llmAgent.js` uses the same loop pattern.
+- Set up the team's Anthropic API account: Console project, API key access for the team and the spending limit
 
 Pull request: #4 `yeasinaiintregation`
 
