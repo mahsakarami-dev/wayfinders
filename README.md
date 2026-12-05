@@ -33,10 +33,10 @@ You type a trip request, such as "3 days in Denver for 2 people with a 1,900 dol
 
 ## Status
 
-- Server and database: done for Checkpoint 1 (Niyoosha)
-- AI agent: in progress (Yeasin)
-- Front end: in progress (Mahsa)
-- Evaluation: not started (Mahsa). Plan: 60 test queries from TravelPlanner
+- Server and database: done (Niyoosha)
+- AI agent: done, Claude Haiku 5.5 with search tools, a rule checker and a repair loop (Yeasin)
+- Front end: done, trip form, history, sample trip picker and Evaluation page (Mahsa)
+- Evaluation: done, 60 TravelPlanner validation queries, agent vs baseline (Mahsa)
 - AWS deployment: running on EC2 with Docker, database on MongoDB Atlas (real TravelPlanner data, flights from March 2022 only)
 
 ## Run the server
