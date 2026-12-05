@@ -13,3 +13,6 @@ build/
 coverage/
 *.log
 .DS_Store
+
+# built client (only made inside Docker)
+server/public/

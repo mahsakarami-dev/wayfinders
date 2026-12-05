@@ -1,5 +1,7 @@
 // The Express app: middleware, routes and error handling.
 // (server.js connects to MongoDB and starts it. The tests use this file directly.)
+const fs = require('fs');
+const path = require('path');
 const express = require('express');
 const cors = require('cors');
 const mongoose = require('mongoose');
@@ -34,6 +36,13 @@ app.use('/api', searchRouter);
 app.use('/api', (req, res) => {
   res.status(404).json({ error: `No route for ${req.method} ${req.originalUrl}` });
 });
+
+// The built React app (only on EC2, the Dockerfile puts it in server/public).
+const publicDir = path.join(__dirname, '..', 'public');
+if (fs.existsSync(publicDir)) {
+  app.use(express.static(publicDir));
+  app.get('*', (req, res) => res.sendFile(path.join(publicDir, 'index.html')));
+}
 
 // Error handler: Express sends errors here (it's the one with 4 parameters).
 app.use((err, req, res, next) => {
