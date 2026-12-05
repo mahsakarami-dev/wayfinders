@@ -4,7 +4,7 @@ An AI travel planning app for our ITEC 4020 group project (Fall 2026, York Unive
 
 You type a trip request, such as "3 days in Denver for 2 people with a 1,900 dollar budget". An AI agent searches flights, places to stay, restaurants and attractions in our database, then gives back a day-by-day plan that stays within the budget.
 
-**Live API (AWS EC2):** http://35.183.39.25:4000/api/health
+**Live site (AWS EC2):** http://35.183.39.25:4000 (health check: http://35.183.39.25:4000/api/health)
 
 ## Team
 
@@ -69,6 +69,18 @@ Then open http://localhost:5173. The client calls the server at `http://localhos
 
 ```
 $env:VITE_API_URL="http://35.183.39.25:4000"; npm run dev
+```
+
+## Deploy on EC2
+
+The `Dockerfile` at the top of the repo builds the React client and puts it in the server image, so one container runs both the website and the API. On the EC2 instance:
+
+```
+cd ~/wayfinders
+git pull
+docker build -t wayfinders-server .
+docker rm -f wayfinders
+docker run -d --name wayfinders --restart always -p 4000:4000 --env-file server/.env wayfinders-server
 ```
 
 ## Secrets

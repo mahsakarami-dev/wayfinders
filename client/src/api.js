@@ -1,4 +1,5 @@
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:4000'
+// '' = same site as the page (on EC2 the server sends the website too)
+const API_URL = import.meta.env.VITE_API_URL ?? 'http://localhost:4000'
 
 const MESSAGES = {
   400: 'Some trip details are not valid.',
