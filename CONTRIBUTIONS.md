@@ -9,10 +9,10 @@ Wayfinders, ITEC 4020 Fall 2026. Each person wrote their own part. The pull requ
 - Placeholder planner for Checkpoint 1 and the search tools the agent calls
 - Security: admin token, query injection check, rate limit on `POST /api/plans`, body limits
 - 55 server tests (Jest, Supertest), API docs and the Postman collection
-- MongoDB Atlas setup, Dockerfile, and the deployment on EC2
+- MongoDB Atlas setup, the Dockerfile (builds the React site into the server image, so one container serves the website and the API), and the deployment on EC2
 - New evaluation fields (mode, hallucination rate, latency, cost) for Mahsa's results
 
-Pull requests: #1 `server-side`, #3 `niyoosha/real-data`, #5 `niyoosha/rate-limit-and-eval-fields`, #7 `niyoosha/cleanup`
+Pull requests: #1 `server-side`, #3 `niyoosha/real-data`, #5 `niyoosha/rate-limit-and-eval-fields`, #7 `niyoosha/cleanup`, #8 `niyoosha/serve-website`
 
 ## Mahsa Karami: front end, AI agent integration and evaluation
 
